@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T07:07:41.712Z",
-  "lastAttemptAt": "2027-01-01T07:07:41.712Z",
+  "generatedAt": "2027-01-01T19:57:31.575Z",
+  "lastAttemptAt": "2027-01-01T19:57:31.575Z",
   "schedule": "每日 02:17、08:17、14:17、20:17（北京时间）采集；GitHub 调度可能延迟。",
   "retentionDays": 90,
   "readingProfile": {
@@ -46,7 +46,7 @@
     }
   ],
   "collection": {
-    "successfulSources": 37,
+    "successfulSources": 40,
     "totalSources": 42,
     "itemCount": 450,
     "eventCount": 7,
@@ -63,7 +63,7 @@
       "scope": "AI 动态",
       "status": "ok",
       "count": 14,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 1,
@@ -78,7 +78,7 @@
       "scope": "AI 动态",
       "status": "ok",
       "count": 12,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 2,
@@ -93,11 +93,11 @@
       "scope": "AI 动态",
       "status": "ok",
       "count": 12,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 2,
-      "latestPublishedAt": "2026-12-30T00:00:00.000Z"
+      "latestPublishedAt": "2026-12-31T00:00:00.000Z"
     },
     {
       "id": "yt-openai",
@@ -106,12 +106,12 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A",
       "type": "atom",
       "scope": "视频分享",
-      "status": "error",
-      "count": 14,
-      "lastSuccessAt": "2026-12-31T19:56:37.454Z",
-      "error": "来源返回 HTTP 503",
+      "status": "ok",
+      "count": 10,
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
+      "error": null,
       "availableCount": 14,
-      "retainedCount": 14,
+      "retainedCount": 4,
       "latestPublishedAt": "2026-12-30T22:48:47.000Z"
     },
     {
@@ -121,12 +121,12 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA",
       "type": "atom",
       "scope": "视频分享",
-      "status": "error",
-      "count": 8,
-      "lastSuccessAt": "2026-12-31T19:56:37.454Z",
-      "error": "来源返回 HTTP 503",
+      "status": "ok",
+      "count": 10,
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
+      "error": null,
       "availableCount": 8,
-      "retainedCount": 8,
+      "retainedCount": 0,
       "latestPublishedAt": "2026-12-17T17:24:23.000Z"
     },
     {
@@ -136,12 +136,12 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A",
       "type": "atom",
       "scope": "视频分享",
-      "status": "error",
-      "count": 14,
-      "lastSuccessAt": "2026-12-31T19:56:37.454Z",
-      "error": "来源返回 HTTP 503",
+      "status": "ok",
+      "count": 10,
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
+      "error": null,
       "availableCount": 14,
-      "retainedCount": 14,
+      "retainedCount": 4,
       "latestPublishedAt": "2026-12-17T18:00:28.000Z"
     },
     {
@@ -153,11 +153,11 @@
       "scope": "Skills",
       "status": "ok",
       "count": 14,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
-      "retainedCount": 0,
-      "latestPublishedAt": "2027-01-01T07:06:46.000Z"
+      "retainedCount": 1,
+      "latestPublishedAt": "2027-01-01T19:56:31.000Z"
     },
     {
       "id": "github-workflows",
@@ -168,11 +168,11 @@
       "scope": "工作流",
       "status": "ok",
       "count": 12,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 2,
-      "latestPublishedAt": "2027-01-01T07:05:39.000Z"
+      "latestPublishedAt": "2027-01-01T19:56:31.000Z"
     },
     {
       "id": "github-ai",
@@ -183,11 +183,11 @@
       "scope": "开源项目",
       "status": "ok",
       "count": 14,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 0,
-      "latestPublishedAt": "2027-01-01T07:07:30.000Z"
+      "latestPublishedAt": "2027-01-01T19:57:24.000Z"
     },
     {
       "id": "hn-ai",
@@ -198,11 +198,11 @@
       "scope": "社区热议",
       "status": "ok",
       "count": 12,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 2,
-      "latestPublishedAt": "2026-12-31T09:16:33.000Z"
+      "latestPublishedAt": "2027-01-01T15:04:49.000Z"
     },
     {
       "id": "x-search",
@@ -230,7 +230,7 @@
       "scope": "音乐科技",
       "status": "ok",
       "count": 12,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 3,
@@ -245,7 +245,7 @@
       "scope": "音乐科技",
       "status": "ok",
       "count": 12,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 2,
@@ -260,7 +260,7 @@
       "scope": "音乐科技",
       "status": "ok",
       "count": 6,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 8,
@@ -275,7 +275,7 @@
       "scope": "音乐科技",
       "status": "ok",
       "count": 5,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 5,
       "retainedCount": 0,
@@ -290,7 +290,7 @@
       "scope": "音乐科技",
       "status": "ok",
       "count": 10,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 6,
       "retainedCount": 0,
@@ -305,11 +305,11 @@
       "scope": "音乐科技",
       "status": "ok",
       "count": 6,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 6,
       "retainedCount": 0,
-      "latestPublishedAt": "2027-01-01T05:32:49.000Z"
+      "latestPublishedAt": "2027-01-01T18:05:48.000Z"
     },
     {
       "id": "github-spatial-audio",
@@ -320,11 +320,11 @@
       "scope": "音乐科技",
       "status": "ok",
       "count": 8,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 6,
-      "latestPublishedAt": "2027-01-01T06:54:16.000Z"
+      "latestPublishedAt": "2027-01-01T19:42:35.000Z"
     },
     {
       "id": "github-music-research",
@@ -335,11 +335,11 @@
       "scope": "音乐科技",
       "status": "ok",
       "count": 8,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 6,
-      "latestPublishedAt": "2027-01-01T07:04:37.000Z"
+      "latestPublishedAt": "2027-01-01T16:43:21.000Z"
     },
     {
       "id": "native-instruments",
@@ -350,7 +350,7 @@
       "scope": "音乐科技",
       "status": "ok",
       "count": 8,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 1,
       "retainedCount": 0,
@@ -365,7 +365,7 @@
       "scope": "财经动态",
       "status": "ok",
       "count": 10,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 4,
@@ -380,7 +380,7 @@
       "scope": "法律政策",
       "status": "ok",
       "count": 8,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 6,
@@ -395,7 +395,7 @@
       "scope": "财经动态",
       "status": "ok",
       "count": 8,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 6,
@@ -410,7 +410,7 @@
       "scope": "财经动态",
       "status": "ok",
       "count": 6,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 3,
       "retainedCount": 0,
@@ -425,7 +425,7 @@
       "scope": "财经动态",
       "status": "ok",
       "count": 8,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 6,
@@ -440,7 +440,7 @@
       "scope": "财经动态",
       "status": "ok",
       "count": 8,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 6,
@@ -455,7 +455,7 @@
       "scope": "财经动态",
       "status": "ok",
       "count": 8,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 6,
@@ -470,11 +470,11 @@
       "scope": "法律政策",
       "status": "ok",
       "count": 8,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 6,
-      "latestPublishedAt": "2027-01-01T00:01:06.000Z"
+      "latestPublishedAt": "2027-01-01T13:00:00.000Z"
     },
     {
       "id": "uk-cma",
@@ -485,7 +485,7 @@
       "scope": "法律政策",
       "status": "ok",
       "count": 8,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 6,
@@ -500,7 +500,7 @@
       "scope": "法律政策",
       "status": "ok",
       "count": 8,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 6,
@@ -515,7 +515,7 @@
       "scope": "法律政策",
       "status": "ok",
       "count": 8,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 3,
       "retainedCount": 0,
@@ -530,7 +530,7 @@
       "scope": "法律政策",
       "status": "ok",
       "count": 5,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 0,
       "retainedCount": 0,
@@ -560,11 +560,11 @@
       "scope": "工作流",
       "status": "ok",
       "count": 5,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 9,
-      "latestPublishedAt": "2027-01-01T04:27:15.000Z"
+      "latestPublishedAt": "2027-01-01T16:38:27.000Z"
     },
     {
       "id": "crawl4ai-releases",
@@ -575,7 +575,7 @@
       "scope": "工作流",
       "status": "ok",
       "count": 5,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 3,
       "retainedCount": 0,
@@ -590,7 +590,7 @@
       "scope": "工作流",
       "status": "ok",
       "count": 5,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 4,
       "retainedCount": 0,
@@ -606,7 +606,7 @@
       "region": "macau",
       "status": "ok",
       "count": 4,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 10,
@@ -622,7 +622,7 @@
       "region": "macau",
       "status": "ok",
       "count": 10,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 4,
@@ -638,11 +638,11 @@
       "region": "hongkong",
       "status": "ok",
       "count": 10,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 4,
-      "latestPublishedAt": "2027-01-01T06:15:00.000Z"
+      "latestPublishedAt": "2027-01-01T07:25:00.000Z"
     },
     {
       "id": "zhuhai-news",
@@ -654,7 +654,7 @@
       "region": "zhuhai",
       "status": "ok",
       "count": 3,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 14,
       "retainedCount": 11,
@@ -670,7 +670,7 @@
       "region": "macau",
       "status": "ok",
       "count": 7,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 7,
       "retainedCount": 0,
@@ -686,7 +686,7 @@
       "region": "macau",
       "status": "ok",
       "count": 0,
-      "lastSuccessAt": "2027-01-01T07:07:41.712Z",
+      "lastSuccessAt": "2027-01-01T19:57:31.575Z",
       "error": null,
       "availableCount": 0,
       "retainedCount": 0,
@@ -709,77 +709,229 @@
   ],
   "items": [
     {
-      "title": "kirodotdev/KiroCrew",
-      "summary": "A persistent workspace for development work that self-improves and continues beyond one session.",
-      "url": "https://github.com/kirodotdev/KiroCrew",
-      "publishedAt": "2027-01-01T07:07:30.000Z",
+      "title": "Nitjsefnie/Overflow",
+      "summary": "Mutual-credit coordination for contributing spare LLM subscription capacity through GitHub issues and pull requests.",
+      "url": "https://github.com/Nitjsefnie/Overflow",
+      "publishedAt": "2027-01-01T19:57:24.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "credit-system",
+        "github-api",
+        "github-webhooks",
+        "issue-tracker",
+        "llm",
+        "mutual-credit"
+      ],
+      "stars": 239,
+      "license": "未声明或未识别，请核对仓库许可",
+      "id": "87a10af56f013af10a42",
+      "platform": "GitHub",
+      "sourceId": "github-ai",
+      "sourceName": "GitHub · AI 开源",
+      "category": "开源项目",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "NousResearch/hermes-agent",
+      "summary": "The agent that grows with you",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "publishedAt": "2027-01-01T19:56:46.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "claude"
+      ],
+      "stars": 278753,
+      "license": "未声明或未识别，请核对仓库许可",
+      "id": "ec2b8bd43eefd65f9cb1",
+      "platform": "GitHub",
+      "sourceId": "github-ai",
+      "sourceName": "GitHub · AI 开源",
+      "category": "开源项目",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "unslothai/unsloth",
+      "summary": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "url": "https://github.com/unslothai/unsloth",
+      "publishedAt": "2027-01-01T19:56:42.000Z",
       "dateLabel": "仓库更新",
       "tags": [
         "agent",
-        "agentic-ai",
-        "agents",
-        "ai-agent",
-        "ai-agents",
-        "automation"
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning",
+        "gemma"
       ],
-      "stars": 5611,
+      "stars": 86512,
       "license": "Apache-2.0",
-      "id": "f03b6c686a597d54579e",
+      "id": "1970f2aab6a882fb2b18",
       "platform": "GitHub",
       "sourceId": "github-ai",
       "sourceName": "GitHub · AI 开源",
       "category": "开源项目",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
     {
-      "title": "avibe-bot/avibe",
-      "summary": "Make your computer a home for your AI partner. Avibe is the local-first Agent OS, with desktop apps for Mac and Windows, an iPhone app, and a command line for Linux. Vibey, its built-in AI partner, works out of the box, and developers can run Claude Code, Code",
-      "url": "https://github.com/avibe-bot/avibe",
-      "publishedAt": "2027-01-01T07:07:25.000Z",
+      "title": "simstudioai/sim",
+      "summary": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability.",
+      "url": "https://github.com/simstudioai/sim",
+      "publishedAt": "2027-01-01T19:56:31.000Z",
       "dateLabel": "仓库更新",
       "tags": [
-        "agent-os",
+        "agent-workflow",
+        "agentic-workflow",
+        "agents",
         "ai",
-        "ai-agents",
-        "ai-partner",
+        "aiagents",
+        "anthropic"
+      ],
+      "stars": 30422,
+      "license": "Apache-2.0",
+      "id": "c0344b99cf81303436b4",
+      "platform": "GitHub",
+      "sourceId": "github-workflows",
+      "sourceName": "GitHub · AI 工作流",
+      "category": "工作流",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "0x0funky/agent-sprite-forge",
+      "summary": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot and Tiled.",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "publishedAt": "2027-01-01T19:56:31.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "2d-game",
+        "agent-skills",
+        "antigravity",
         "claude-code",
+        "claude-skills",
         "codex"
       ],
-      "stars": 666,
+      "stars": 16612,
       "license": "MIT",
-      "id": "bb3117f0f72da654b09c",
+      "id": "359808d7ce0b692e2100",
       "platform": "GitHub",
-      "sourceId": "github-ai",
-      "sourceName": "GitHub · AI 开源",
-      "category": "开源项目",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "sourceId": "github-skills",
+      "sourceName": "GitHub · Agent Skills",
+      "category": "Skills",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
     {
-      "title": "ChanMeng666/archlang",
-      "summary": "Floor plans your AI can write, and you can check. ArchLang turns a short text file into a floor plan with exact sizes and points out problems such as a room with no way in. Exports SVG, DXF, PDF and PNG. Open source, MIT.",
-      "url": "https://github.com/ChanMeng666/archlang",
-      "publishedAt": "2027-01-01T07:07:18.000Z",
+      "title": "paperclipai/paperclip",
+      "summary": "The open-source app everyone uses to manage agents at work",
+      "url": "https://github.com/paperclipai/paperclip",
+      "publishedAt": "2027-01-01T19:55:53.000Z",
       "dateLabel": "仓库更新",
       "tags": [
+        "acpx",
+        "agent-orchestration",
+        "agent-skills",
+        "agentic-ai",
         "ai-agents",
-        "architecture",
-        "cad",
-        "claude-code-plugin",
-        "cli",
-        "compiler"
+        "ai-engineering"
       ],
-      "stars": 496,
+      "stars": 126176,
       "license": "MIT",
-      "id": "9495acff6c0461109b4e",
+      "id": "a5e43b1572bfaf36e264",
       "platform": "GitHub",
       "sourceId": "github-ai",
       "sourceName": "GitHub · AI 开源",
       "category": "开源项目",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "starl3xx/ethical-genealogy-agent-kit",
+      "summary": "Plugin for Claude Code, Codex, Gemini, Hermes and Grok Bot, and open-source kit for ethical AI genealogy research: a human desk with ready searches for 63 archives, a register of who may search 200+ archives, checks for family tree files and outside skills, ha",
+      "url": "https://github.com/starl3xx/ethical-genealogy-agent-kit",
+      "publishedAt": "2027-01-01T19:55:50.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "archival-research",
+        "claude-code",
+        "claude-code-plugin",
+        "codex"
+      ],
+      "stars": 98,
+      "license": "MIT",
+      "id": "ed8e2304a223e12f644f",
+      "platform": "GitHub",
+      "sourceId": "github-skills",
+      "sourceName": "GitHub · Agent Skills",
+      "category": "Skills",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": [
+        "写作与研究"
+      ]
+    },
+    {
+      "title": "langbot-app/LangBot",
+      "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langfl",
+      "url": "https://github.com/langbot-app/LangBot",
+      "publishedAt": "2027-01-01T19:55:11.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "agent",
+        "coze",
+        "deepseek",
+        "dify",
+        "dingtalk",
+        "discord"
+      ],
+      "stars": 28428,
+      "license": "Apache-2.0",
+      "id": "a44c7aa65560264887f0",
+      "platform": "GitHub",
+      "sourceId": "github-ai",
+      "sourceName": "GitHub · AI 开源",
+      "category": "开源项目",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "gptme/gptme",
+      "summary": "Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!",
+      "url": "https://github.com/gptme/gptme",
+      "publishedAt": "2027-01-01T19:54:59.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "agent",
+        "agents",
+        "ai-agents",
+        "ai-assistant",
+        "anthropic",
+        "autonomous-agents"
+      ],
+      "stars": 4605,
+      "license": "MIT",
+      "id": "5fadfef082632d30513d",
+      "platform": "GitHub",
+      "sourceId": "github-ai",
+      "sourceName": "GitHub · AI 开源",
+      "category": "开源项目",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -787,7 +939,7 @@
       "title": "BitterSecurity/Decepticon",
       "summary": "Autonomous Hacking Agent for Red Team",
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "publishedAt": "2027-01-01T07:07:16.000Z",
+      "publishedAt": "2027-01-01T19:54:18.000Z",
       "dateLabel": "仓库更新",
       "tags": [
         "agent",
@@ -797,41 +949,1154 @@
         "autonomous-exploit-testing",
         "cybersecurity"
       ],
-      "stars": 33371,
+      "stars": 33970,
       "license": "Apache-2.0",
       "id": "3aa32745f514d339e8cb",
       "platform": "GitHub",
       "sourceId": "github-ai",
       "sourceName": "GitHub · AI 开源",
       "category": "开源项目",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
     {
-      "title": "yungSNAT/reformed-agent",
-      "summary": "Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.",
-      "url": "https://github.com/yungSNAT/reformed-agent",
-      "publishedAt": "2027-01-01T07:06:49.000Z",
+      "title": "cogwheel0/conduit",
+      "summary": "Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux.",
+      "url": "https://github.com/cogwheel0/conduit",
+      "publishedAt": "2027-01-01T19:53:56.000Z",
       "dateLabel": "仓库更新",
       "tags": [
-        "agent-harness",
-        "agent-orchestration",
-        "agents",
-        "ai-agent",
-        "autonomous-agents",
-        "chatgpt"
+        "ai-agents",
+        "ai-assistant",
+        "android",
+        "chat",
+        "chatbot",
+        "cross-platform"
       ],
-      "stars": 2309,
-      "license": "MIT",
-      "id": "6c33bea24c0b52970ad6",
+      "stars": 2720,
+      "license": "GPL-3.0",
+      "id": "300348e1180e10daf0f6",
       "platform": "GitHub",
       "sourceId": "github-ai",
       "sourceName": "GitHub · AI 开源",
       "category": "开源项目",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
+    },
+    {
+      "title": "cocofhu/grasp",
+      "summary": "Grasp helps you manage multiple projects and parallel coding agents in one visual workflow, so humans can understand faster and ship more.",
+      "url": "https://github.com/cocofhu/grasp",
+      "publishedAt": "2027-01-01T19:53:12.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "agent",
+        "ai",
+        "browser-automation",
+        "harness",
+        "harness-ai",
+        "harness-ci"
+      ],
+      "stars": 358,
+      "license": "MIT",
+      "id": "2cc3e2086a6f89e3c148",
+      "platform": "GitHub",
+      "sourceId": "github-workflows",
+      "sourceName": "GitHub · AI 工作流",
+      "category": "工作流",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "mvschwarz/openrig",
+      "summary": "Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.",
+      "url": "https://github.com/mvschwarz/openrig",
+      "publishedAt": "2027-01-01T19:53:05.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "agent-harness",
+        "agent-orchestration",
+        "agent-skills",
+        "ai-coding",
+        "claude-code",
+        "cli"
+      ],
+      "stars": 9229,
+      "license": "Apache-2.0",
+      "id": "a5babe6eb0c3a37fb08e",
+      "platform": "GitHub",
+      "sourceId": "github-skills",
+      "sourceName": "GitHub · Agent Skills",
+      "category": "Skills",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "CherryHQ/cherry-studio",
+      "summary": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+      "url": "https://github.com/CherryHQ/cherry-studio",
+      "publishedAt": "2027-01-01T19:51:51.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "agent-skills",
+        "agent-workspace",
+        "ai-assistant",
+        "ai-automation",
+        "ai-chat",
+        "ai-workspace"
+      ],
+      "stars": 55056,
+      "license": "AGPL-3.0",
+      "id": "b1b1542da472edd24925",
+      "platform": "GitHub",
+      "sourceId": "github-skills",
+      "sourceName": "GitHub · Agent Skills",
+      "category": "Skills",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "exmergo/dex",
+      "summary": "Dex lets your agent build your analytics.",
+      "url": "https://github.com/exmergo/dex",
+      "publishedAt": "2027-01-01T19:50:33.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "agent",
+        "agent-skills",
+        "analytics",
+        "analytics-engineering",
+        "bigquery",
+        "claude-code"
+      ],
+      "stars": 174,
+      "license": "Apache-2.0",
+      "id": "45f3215c5342fb61556c",
+      "platform": "GitHub",
+      "sourceId": "github-skills",
+      "sourceName": "GitHub · Agent Skills",
+      "category": "Skills",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "BerriAI/litellm",
+      "summary": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "url": "https://github.com/BerriAI/litellm",
+      "publishedAt": "2027-01-01T19:50:27.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "ai-gateway",
+        "anthropic",
+        "azure-openai",
+        "bedrock",
+        "gateway",
+        "langchain"
+      ],
+      "stars": 66510,
+      "license": "未声明或未识别，请核对仓库许可",
+      "id": "dab892839df45099e3fc",
+      "platform": "GitHub",
+      "sourceId": "github-ai",
+      "sourceName": "GitHub · AI 开源",
+      "category": "开源项目",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "bytechefhq/bytechef",
+      "summary": "Open-source AI agents and workflow automation. Self-host or embed in your SaaS. Apache 2.0 alternative to n8n and Zapier.",
+      "url": "https://github.com/bytechefhq/bytechef",
+      "publishedAt": "2027-01-01T19:50:21.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "ai",
+        "ai-agents",
+        "api",
+        "automation",
+        "embedded-ipaas",
+        "hacktoberfest"
+      ],
+      "stars": 1093,
+      "license": "未声明或未识别，请核对仓库许可",
+      "id": "8fab7f8f1f4a757114f9",
+      "platform": "GitHub",
+      "sourceId": "github-workflows",
+      "sourceName": "GitHub · AI 工作流",
+      "category": "工作流",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "DeadInternetStudios/wet-pixels",
+      "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "publishedAt": "2027-01-01T19:49:29.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "2d-graphics",
+        "agent-skills",
+        "ai-agents",
+        "aseprite",
+        "claude-code",
+        "codex"
+      ],
+      "stars": 5075,
+      "license": "MIT",
+      "id": "a93bd4136c8d49d1a653",
+      "platform": "GitHub",
+      "sourceId": "github-skills",
+      "sourceName": "GitHub · Agent Skills",
+      "category": "Skills",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": [
+        "实时交互"
+      ]
+    },
+    {
+      "title": "wici-ai/inferssd",
+      "summary": "Run models larger than your RAM or VRAM by streaming MoE experts from SSD. Built on llama.cpp.",
+      "url": "https://github.com/wici-ai/inferssd",
+      "publishedAt": "2027-01-01T19:48:07.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "cuda",
+        "gguf",
+        "linux",
+        "llama-cpp",
+        "llm",
+        "llm-inference"
+      ],
+      "stars": 1110,
+      "license": "Apache-2.0",
+      "id": "a105d7ef246bdc523c65",
+      "platform": "GitHub",
+      "sourceId": "github-ai",
+      "sourceName": "GitHub · AI 开源",
+      "category": "开源项目",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "PurpleDoubleD/locally-uncensored",
+      "summary": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "publishedAt": "2027-01-01T19:47:52.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "agent",
+        "ai-chat",
+        "ai-studio",
+        "all-in-one",
+        "coding-agent",
+        "desktop-app"
+      ],
+      "stars": 10828,
+      "license": "AGPL-3.0",
+      "id": "b823134c94ac4798ae9f",
+      "platform": "GitHub",
+      "sourceId": "github-ai",
+      "sourceName": "GitHub · AI 开源",
+      "category": "开源项目",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "anhnx000/viet-nhu-nguoi-vietnamese-humanizer",
+      "summary": "Vietnamese humanizer skill for Claude Code, Codex and Cursor. Rewrites AI-sounding Vietnamese so it reads like a person wrote it, keeping names, numbers, dates and negations. Ships the Vietnamese Humanizer Benchmark (76 cases, run on Claude and GPT), no AI-det",
+      "url": "https://github.com/anhnx000/viet-nhu-nguoi-vietnamese-humanizer",
+      "publishedAt": "2027-01-01T19:47:13.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "agent-skills",
+        "ai-humanizer",
+        "ai-writing",
+        "anti-slop",
+        "chatgpt",
+        "chong-giong-van-ai"
+      ],
+      "stars": 152,
+      "license": "MIT",
+      "id": "0a790c9b986ce43a317d",
+      "platform": "GitHub",
+      "sourceId": "github-skills",
+      "sourceName": "GitHub · Agent Skills",
+      "category": "Skills",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": [
+        "写作与研究"
+      ]
+    },
+    {
+      "title": "EuroEval/EuroEval",
+      "summary": "The robust European language model benchmark.",
+      "url": "https://github.com/EuroEval/EuroEval",
+      "publishedAt": "2027-01-01T19:46:20.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "european",
+        "evaluation-framework",
+        "leaderboard",
+        "llm",
+        "nlp"
+      ],
+      "stars": 208,
+      "license": "MIT",
+      "id": "5f1afede85717a52cdb3",
+      "platform": "GitHub",
+      "sourceId": "github-ai",
+      "sourceName": "GitHub · AI 开源",
+      "category": "开源项目",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "Significant-Gravitas/AutoGPT",
+      "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "publishedAt": "2027-01-01T19:46:18.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "agentic-ai",
+        "agentic-workflow",
+        "agents",
+        "ai",
+        "ai-agent-builder",
+        "ai-agents"
+      ],
+      "stars": 188878,
+      "license": "未声明或未识别，请核对仓库许可",
+      "id": "7fc08de27bce1b0c7e7a",
+      "platform": "GitHub",
+      "sourceId": "github-workflows",
+      "sourceName": "GitHub · AI 工作流",
+      "category": "工作流",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": [
+        "写作与研究"
+      ]
+    },
+    {
+      "title": "humanfia/humanize",
+      "summary": "The agent flow system for token maxxing",
+      "url": "https://github.com/humanfia/humanize",
+      "publishedAt": "2027-01-01T19:45:41.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "agent",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "flow"
+      ],
+      "stars": 570,
+      "license": "Apache-2.0",
+      "id": "deddcb4472d26ac1b6e1",
+      "platform": "GitHub",
+      "sourceId": "github-ai",
+      "sourceName": "GitHub · AI 开源",
+      "category": "开源项目",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "NPC-Worldwide/npcpy",
+      "summary": "The python library for research and development in NLP, multimodal LLMs, Agents, ML, Knowledge Graphs, and more.",
+      "url": "https://github.com/NPC-Worldwide/npcpy",
+      "publishedAt": "2027-01-01T19:45:04.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "agents",
+        "ai",
+        "llm",
+        "mcp",
+        "mcp-client",
+        "mcp-server"
+      ],
+      "stars": 1540,
+      "license": "MIT",
+      "id": "6aef2b225a60f7ee196f",
+      "platform": "GitHub",
+      "sourceId": "github-ai",
+      "sourceName": "GitHub · AI 开源",
+      "category": "开源项目",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": [
+        "写作与研究"
+      ]
+    },
+    {
+      "title": "afjcjsbx/picoclaw",
+      "summary": "Ultra-lightweight, open-source, self-hosted personal AI assistant in Go for RISC-V, SBCs, and embedded systems. Active PicoClaw fork with WebUI, MCP, memory, multi-agent workflows, plugins, and chat apps.",
+      "url": "https://github.com/afjcjsbx/picoclaw",
+      "publishedAt": "2027-01-01T19:44:33.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "agent",
+        "ai",
+        "ai-agent",
+        "arm",
+        "edge-ai",
+        "embedded"
+      ],
+      "stars": 85,
+      "license": "MIT",
+      "id": "c8939df8f47b6405a4e5",
+      "platform": "GitHub",
+      "sourceId": "github-workflows",
+      "sourceName": "GitHub · AI 工作流",
+      "category": "工作流",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "career-ops-hq/career-ops",
+      "summary": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks ap",
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "publishedAt": "2027-01-01T19:44:14.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "agent-skills",
+        "ai-agent",
+        "ai-job-search",
+        "ats",
+        "career-ops",
+        "claude-code"
+      ],
+      "stars": 92220,
+      "license": "MIT",
+      "id": "bb9a7497c136f753139e",
+      "platform": "GitHub",
+      "sourceId": "github-skills",
+      "sourceName": "GitHub · Agent Skills",
+      "category": "Skills",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "sickn33/agentic-awesome-skills",
+      "summary": "4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "publishedAt": "2027-01-01T19:43:21.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "agent-skills",
+        "agentic-skills",
+        "ai-agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "ai-workflows"
+      ],
+      "stars": 56245,
+      "license": "MIT",
+      "id": "e8a7d399fdede5110e41",
+      "platform": "GitHub",
+      "sourceId": "github-skills",
+      "sourceName": "GitHub · Agent Skills",
+      "category": "Skills",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "vespertineapp/Vespertine",
+      "summary": "Free, open-source, surround bit-perfect music player for Mac. Switches your DAC to every track's native format, plays DSD, Dolby Atmos, TrueHD and DTS, renders surround as Spatial Audio on AirPods, and catches fake hi-res files.",
+      "url": "https://github.com/vespertineapp/Vespertine",
+      "publishedAt": "2027-01-01T19:42:35.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "ac-4",
+        "audio-player",
+        "audiophile",
+        "bit-perfect",
+        "core-audio",
+        "dolby-atmos"
+      ],
+      "stars": 89,
+      "license": "GPL-3.0",
+      "id": "36772efa137679ff2c37",
+      "platform": "GitHub",
+      "sourceId": "github-spatial-audio",
+      "sourceName": "GitHub · 空间音频",
+      "category": "音乐科技",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": [
+        "空间音频"
+      ]
+    },
+    {
+      "title": "scenario-labs/skills",
+      "summary": "Skills that teach AI agents to make production-ready images, video, audio, and 3D through the Scenario MCP: pick the right model, price before spending, keep characters and brands consistent. Plus expert tools that drive Blender, Maya, ZBrush, 3ds Max, Photosh",
+      "url": "https://github.com/scenario-labs/skills",
+      "publishedAt": "2027-01-01T19:42:04.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "blender",
+        "claude-code",
+        "claude-skills",
+        "codex"
+      ],
+      "stars": 6273,
+      "license": "MIT",
+      "id": "4c4e9e4faa27af447c21",
+      "platform": "GitHub",
+      "sourceId": "github-skills",
+      "sourceName": "GitHub · Agent Skills",
+      "category": "Skills",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "microsoft/SkillOpt",
+      "summary": "SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.",
+      "url": "https://github.com/microsoft/SkillOpt",
+      "publishedAt": "2027-01-01T19:42:01.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "agent-skills",
+        "agentopt",
+        "ai-agents",
+        "llm-agents",
+        "prompt-optimization",
+        "self-evolving-agents"
+      ],
+      "stars": 20442,
+      "license": "MIT",
+      "id": "3757de6abc6b2720815b",
+      "platform": "GitHub",
+      "sourceId": "github-skills",
+      "sourceName": "GitHub · Agent Skills",
+      "category": "Skills",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "dembrandt/dembrandt",
+      "summary": "Extract the design system from any website in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes. CLI and MCP server.",
+      "url": "https://github.com/dembrandt/dembrandt",
+      "publishedAt": "2027-01-01T19:40:42.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "agent-skills",
+        "ai-design",
+        "claude-code",
+        "cli",
+        "css",
+        "design-engineering"
+      ],
+      "stars": 4404,
+      "license": "MIT",
+      "id": "cf10fe905d1deffdcc4f",
+      "platform": "GitHub",
+      "sourceId": "github-skills",
+      "sourceName": "GitHub · Agent Skills",
+      "category": "Skills",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "kajisho5/ffmpeg-skill",
+      "summary": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "publishedAt": "2027-01-01T19:37:24.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "audio-processing",
+        "captions",
+        "claude-code",
+        "codex"
+      ],
+      "stars": 20060,
+      "license": "未声明或未识别，请核对仓库许可",
+      "id": "bd036b2924d3b3d21ca3",
+      "platform": "GitHub",
+      "sourceId": "github-skills",
+      "sourceName": "GitHub · Agent Skills",
+      "category": "Skills",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": [
+        "AI 音乐"
+      ]
+    },
+    {
+      "title": "Pinvou/pinvou-agent",
+      "summary": "Open-source desktop AI agent for tools, files, knowledge, workflows, and real deliverables.",
+      "url": "https://github.com/Pinvou/pinvou-agent",
+      "publishedAt": "2027-01-01T19:36:33.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "agent-client-protocol",
+        "agent-skills",
+        "agentic-ai",
+        "ai",
+        "ai-agent",
+        "ai-agents"
+      ],
+      "stars": 2948,
+      "license": "MIT",
+      "id": "75b90b8224bac171a5ab",
+      "platform": "GitHub",
+      "sourceId": "github-workflows",
+      "sourceName": "GitHub · AI 工作流",
+      "category": "工作流",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "mgth/Omniphony",
+      "summary": "Real-time spatial / object-based audio rendering engine (VBAP + binaural) for multichannel and 3D audio — speakers or headphones.",
+      "url": "https://github.com/mgth/Omniphony",
+      "publishedAt": "2027-01-01T18:56:36.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "3d-audio",
+        "ambisonics",
+        "binaural",
+        "object-audio",
+        "rust",
+        "spatial-audio"
+      ],
+      "stars": 171,
+      "license": "GPL-3.0",
+      "id": "a1135635818ace078e3c",
+      "platform": "GitHub",
+      "sourceId": "github-spatial-audio",
+      "sourceName": "GitHub · 空间音频",
+      "category": "音乐科技",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": [
+        "空间音频",
+        "实时交互"
+      ]
+    },
+    {
+      "title": "ryurikoneko/DAWLoop",
+      "summary": "AI-assisted music creation and verifiable DAW automation: open-source Desktop and Runtime, plus the proprietary DAWLoop Composer VST3 plugin.",
+      "url": "https://github.com/ryurikoneko/DAWLoop",
+      "publishedAt": "2027-01-01T18:05:48.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "ableton-live",
+        "ai-agents",
+        "ai-music",
+        "audio-to-midi",
+        "automation",
+        "bitwig-studio"
+      ],
+      "stars": 24,
+      "license": "MIT",
+      "id": "2812c427d2ebca20a6c8",
+      "platform": "GitHub",
+      "sourceId": "github-audio-midi",
+      "sourceName": "GitHub · 音频转 MIDI",
+      "category": "音乐科技",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": [
+        "AI 音乐",
+        "音乐制作"
+      ]
+    },
+    {
+      "title": "loteran/Arctis-Sound-Manager",
+      "summary": "SteelSeries headset manager for Linux — GG & Sonar alternative for Arctis: Sonar EQ with 330+ game presets, ChatMix, Game/Chat/Media mixer, spatial audio, sidetone, ANC, battery and OLED. Arctis Nova Pro Wireless & Wired, Nova Pro Omni, Nova Elite, Nova 7/7P/5",
+      "url": "https://github.com/loteran/Arctis-Sound-Manager",
+      "publishedAt": "2027-01-01T17:35:58.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "arctis",
+        "arctis-nova-pro",
+        "arctis-nova-pro-wireless",
+        "bazzite",
+        "chatmix",
+        "equalizer"
+      ],
+      "stars": 261,
+      "license": "未声明或未识别，请核对仓库许可",
+      "id": "29c0389da759afaeb8ee",
+      "platform": "GitHub",
+      "sourceId": "github-spatial-audio",
+      "sourceName": "GitHub · 空间音频",
+      "category": "音乐科技",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": [
+        "空间音频"
+      ]
+    },
+    {
+      "title": "n8n-io/n8n",
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "url": "https://github.com/n8n-io/n8n",
+      "publishedAt": "2027-01-01T17:05:06.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "ai",
+        "apis",
+        "automation",
+        "cli",
+        "data-flow",
+        "development"
+      ],
+      "stars": 216231,
+      "license": "未声明或未识别，请核对仓库许可",
+      "id": "c37165a31cd3fc399e84",
+      "platform": "GitHub",
+      "sourceId": "github-workflows",
+      "sourceName": "GitHub · AI 工作流",
+      "category": "工作流",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "henrydaum/second-brain",
+      "summary": "Second Brain is an AI agent framework that acts as an operating system, using a plugin system and microkernel architecture to expand its own capabilities while remaining secure.",
+      "url": "https://github.com/henrydaum/second-brain",
+      "publishedAt": "2027-01-01T16:54:47.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "agentic-ai",
+        "agentic-workflow",
+        "agents",
+        "ai",
+        "ai-agent",
+        "ai-agents"
+      ],
+      "stars": 712,
+      "license": "MIT",
+      "id": "49a3b23c653abfd61e79",
+      "platform": "GitHub",
+      "sourceId": "github-workflows",
+      "sourceName": "GitHub · AI 工作流",
+      "category": "工作流",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "superuser404notfound/AetherEngine",
+      "summary": "Media player engine for iOS, tvOS, macOS and visionOS. FFmpeg demux, VideoToolbox / dav1d / libavcodec decode, live TV with DVR timeshift and hardware deinterlace, Dolby Atmos passthrough, lossless TrueHD and DTS:X height channels, HDR10 / HDR10+ / Dolby Visio",
+      "url": "https://github.com/superuser404notfound/AetherEngine",
+      "publishedAt": "2027-01-01T16:49:19.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "av1",
+        "avfoundation",
+        "dolby-atmos",
+        "dolby-vision",
+        "dvr",
+        "ffmpeg"
+      ],
+      "stars": 660,
+      "license": "未声明或未识别，请核对仓库许可",
+      "id": "e346bff54c889a087f74",
+      "platform": "GitHub",
+      "sourceId": "github-spatial-audio",
+      "sourceName": "GitHub · 空间音频",
+      "category": "音乐科技",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": [
+        "空间音频"
+      ]
+    },
+    {
+      "title": "dlepaux/realtime-bpm-analyzer",
+      "summary": "Tempo (BPM) detection for the browser with the Web Audio API: files, streams, the microphone or any audio node, live as the audio plays. Also runs in Node, Bun and Deno, from a CLI and an MCP server, and in Python and Java. TypeScript, zero dependencies.",
+      "url": "https://github.com/dlepaux/realtime-bpm-analyzer",
+      "publishedAt": "2027-01-01T16:43:21.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "analyzer",
+        "audio",
+        "audio-analysis",
+        "audiobuffer",
+        "audiocontext",
+        "audionode"
+      ],
+      "stars": 343,
+      "license": "Apache-2.0",
+      "id": "b0dfcc28e3d177b42eff",
+      "platform": "GitHub",
+      "sourceId": "github-music-research",
+      "sourceName": "GitHub · 音乐信息检索",
+      "category": "音乐科技",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": [
+        "AI 音乐",
+        "写作与研究"
+      ]
+    },
+    {
+      "title": "RSSHub v2027.1.1-9060.gee175cc",
+      "summary": "Source commit: ee175cca8f3b5d0e18b541cc77622c04516775a2 Changes since v2027.1.1-9059.g41c6827: - ee175cc feat(route/sciencedirect): add publication feeds by ISSN (#24422) Published multi-platform images: - ghcr.io/diygod/rsshub:ee175cca8f3b5d0e18b541cc77622c04",
+      "url": "https://github.com/DIYgod/RSSHub/releases/tag/v2027.1.1-9060.gee175cc",
+      "publishedAt": "2027-01-01T16:38:27.000Z",
+      "dateLabel": "正式发行",
+      "tags": [
+        "v2027.1.1-9060.gee175cc"
+      ],
+      "id": "809d637af0b72927c656",
+      "platform": "GitHub",
+      "sourceId": "rsshub-releases",
+      "sourceName": "RSSHub · 正式发行",
+      "category": "工作流",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "RSSHub v2027.1.1-9059.g41c6827",
+      "summary": "Source commit: 41c682730f65a089d79c3a7019629cca413988d1 Changes since v2027.1.1-9058.g06b420e: - 41c6827 fix(views/rss): prepend 'doi:' to DOI identifiers (#24440) Published multi-platform images: - ghcr.io/diygod/rsshub:41c682730f65a089d79c3a7019629cca413988d",
+      "url": "https://github.com/DIYgod/RSSHub/releases/tag/v2027.1.1-9059.g41c6827",
+      "publishedAt": "2027-01-01T16:29:32.000Z",
+      "dateLabel": "正式发行",
+      "tags": [
+        "v2027.1.1-9059.g41c6827"
+      ],
+      "id": "0e5aecc8e97c8deaf1ec",
+      "platform": "GitHub",
+      "sourceId": "rsshub-releases",
+      "sourceName": "RSSHub · 正式发行",
+      "category": "工作流",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "RSSHub v2027.1.1-9058.g06b420e",
+      "summary": "Source commit: 06b420e9bcd5d0897a883365ded63d98af5a918c Changes since v2027.1.1-9057.gdae4fec: - 06b420e fix(route/nber): preserve individual working paper authors (#24438) Published multi-platform images: - ghcr.io/diygod/rsshub:06b420e9bcd5d0897a883365ded63d",
+      "url": "https://github.com/DIYgod/RSSHub/releases/tag/v2027.1.1-9058.g06b420e",
+      "publishedAt": "2027-01-01T16:03:35.000Z",
+      "dateLabel": "正式发行",
+      "tags": [
+        "v2027.1.1-9058.g06b420e"
+      ],
+      "id": "9205894e8e595f39c709",
+      "platform": "GitHub",
+      "sourceId": "rsshub-releases",
+      "sourceName": "RSSHub · 正式发行",
+      "category": "工作流",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": [
+        "写作与研究"
+      ]
+    },
+    {
+      "title": "manor-os/manor-ai",
+      "summary": "Self-hosted AI workspace where teams run agents on their own documents, tasks and tools, with human approval required before an agent touches an outside system.",
+      "url": "https://github.com/manor-os/manor-ai",
+      "publishedAt": "2027-01-01T16:01:45.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "agentic-ai",
+        "ai",
+        "ai-agents",
+        "ai-workflows",
+        "ai-workspaces",
+        "business-automation"
+      ],
+      "stars": 138,
+      "license": "未声明或未识别，请核对仓库许可",
+      "id": "c8b23fd54334a9b01c4e",
+      "platform": "GitHub",
+      "sourceId": "github-workflows",
+      "sourceName": "GitHub · AI 工作流",
+      "category": "工作流",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "qdTXTbp/FuFumidi",
+      "summary": "FuFumidi Offline MIDI workstation. Portable version online installer https://github.com/monologue82/FuInstaller FuFumidi离线 MIDI 工作站.便携版在线安装器https://github.com/monologue82/FuInstaller",
+      "url": "https://github.com/qdTXTbp/FuFumidi",
+      "publishedAt": "2027-01-01T15:42:54.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "audio-to-midi",
+        "basic-pitch",
+        "dawproject",
+        "demucs",
+        "desktop-app",
+        "electron"
+      ],
+      "stars": 42,
+      "license": "未声明或未识别，请核对仓库许可",
+      "id": "a1c156fa97abd0206b93",
+      "platform": "GitHub",
+      "sourceId": "github-audio-midi",
+      "sourceName": "GitHub · 音频转 MIDI",
+      "category": "音乐科技",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": [
+        "AI 音乐",
+        "音乐制作"
+      ]
+    },
+    {
+      "title": "RSSHub v2027.1.1-9057.gdae4fec",
+      "summary": "Source commit: dae4fecfa71b38ca558b82d9409e54a86eab6ec7 Changes since v2027.1.1-9056.g83b2815: - dae4fec fix(route/guangzhoumetro): follow the news page to its new address (#24436) Published multi-platform images: - ghcr.io/diygod/rsshub:dae4fecfa71b38ca558b82",
+      "url": "https://github.com/DIYgod/RSSHub/releases/tag/v2027.1.1-9057.gdae4fec",
+      "publishedAt": "2027-01-01T15:42:49.000Z",
+      "dateLabel": "正式发行",
+      "tags": [
+        "v2027.1.1-9057.gdae4fec"
+      ],
+      "id": "127a795cf20d25cd4841",
+      "platform": "GitHub",
+      "sourceId": "rsshub-releases",
+      "sourceName": "RSSHub · 正式发行",
+      "category": "工作流",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "RSSHub v2027.1.1-9056.g83b2815",
+      "summary": "Source commit: 83b28151352b51be9f8e086bec092ba9d3b4d44e Changes since v2027.1.1-9055.g1075008: - 83b2815 fix(route/aeaweb): preserve individual authors in journal feeds (#24437) - 0f9b0e0 style: auto format Published multi-platform images: - ghcr.io/diygod/rss",
+      "url": "https://github.com/DIYgod/RSSHub/releases/tag/v2027.1.1-9056.g83b2815",
+      "publishedAt": "2027-01-01T15:42:30.000Z",
+      "dateLabel": "正式发行",
+      "tags": [
+        "v2027.1.1-9056.g83b2815"
+      ],
+      "id": "dc7e8d96caa0dfe443e9",
+      "platform": "GitHub",
+      "sourceId": "rsshub-releases",
+      "sourceName": "RSSHub · 正式发行",
+      "category": "工作流",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": []
+    },
+    {
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "summary": "Hacker News 社区讨论，收录时 367 点、310 条评论。摘要与观点请以原文为准。",
+      "publishedAt": "2027-01-01T15:04:49.000Z",
+      "tags": [
+        "社区讨论"
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51147543",
+      "id": "718b10187c81967eadbd",
+      "platform": "Hacker News",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI 讨论",
+      "category": "社区热议",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "dateLabel": "原文",
+      "topics": []
+    },
+    {
+      "title": "ttm/music",
+      "summary": "Extreme-fidelity sound synthesis in Python: notes, filters, noise, spatial audio, auditory stimuli, test signals and singing, computed sample by sample",
+      "url": "https://github.com/ttm/music",
+      "publishedAt": "2027-01-01T14:38:37.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "additive-synthesis",
+        "audio",
+        "binaural",
+        "binaural-beats",
+        "biosyncare",
+        "campanology"
+      ],
+      "stars": 74,
+      "license": "MIT",
+      "id": "86b581ae5e20951f25ea",
+      "platform": "GitHub",
+      "sourceId": "github-spatial-audio",
+      "sourceName": "GitHub · 空间音频",
+      "category": "音乐科技",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": [
+        "空间音频"
+      ]
+    },
+    {
+      "title": "Saurabh1616/Amplura-Windows",
+      "summary": "Per-app volume, output and audio effects on Windows, plus control of OnePlus, Oppo, Realme, Dizo, Samsung, Sony, Nothing and CMF earbuds. Unofficial Rust port of Amplura for Mac.",
+      "url": "https://github.com/Saurabh1616/Amplura-Windows",
+      "publishedAt": "2027-01-01T14:22:54.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "audio",
+        "audio-effects",
+        "audio-routing",
+        "autoeq",
+        "bluetooth",
+        "earbuds"
+      ],
+      "stars": 66,
+      "license": "MIT",
+      "id": "66db25bf75e95ae6d299",
+      "platform": "GitHub",
+      "sourceId": "github-spatial-audio",
+      "sourceName": "GitHub · 空间音频",
+      "category": "音乐科技",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": [
+        "空间音频"
+      ]
+    },
+    {
+      "title": "Guidance: Patents: Manual of Patent Practice",
+      "url": "https://www.gov.uk/government/publications/patents-manual-of-patent-practice",
+      "summary": "The Manual of Patent Practice explains the Intellectual Property Office's practice under the Patents Act 1977.",
+      "publishedAt": "2027-01-01T13:00:00.000Z",
+      "dateLabel": "更新",
+      "tags": [
+        "Guidance"
+      ],
+      "id": "9c77d47c9a63199c5f67",
+      "platform": "官方资讯",
+      "sourceId": "uk-ipo",
+      "sourceName": "英国知识产权局 · 动态",
+      "category": "法律政策",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": [
+        "法律与版权"
+      ],
+      "jurisdiction": "英国"
+    },
+    {
+      "title": "AaronZ345/ISDrama",
+      "summary": "Dataset and evaluation code of ISDrama(ACM-MM 2025): Immersive Spatial Drama Generation through Multimodal Prompting",
+      "url": "https://github.com/AaronZ345/ISDrama",
+      "publishedAt": "2027-01-01T10:50:13.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "binaural-rendering",
+        "dataset",
+        "drama",
+        "evaluation",
+        "spatial-audio",
+        "video"
+      ],
+      "stars": 238,
+      "license": "未声明或未识别，请核对仓库许可",
+      "id": "d8481322e9cb46946991",
+      "platform": "GitHub",
+      "sourceId": "github-spatial-audio",
+      "sourceName": "GitHub · 空间音频",
+      "category": "音乐科技",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": [
+        "空间音频"
+      ]
+    },
+    {
+      "title": "Metacreation-Lab/MIDI-GPT",
+      "summary": "GPT-2 transformer for controllable, multitrack symbolic music generation",
+      "url": "https://github.com/Metacreation-Lab/MIDI-GPT",
+      "publishedAt": "2027-01-01T07:49:46.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "computer-music",
+        "cpp",
+        "deep-learning",
+        "generative-ai",
+        "gpt2",
+        "midi"
+      ],
+      "stars": 136,
+      "license": "MIT",
+      "id": "6d2bc9bf4c62a5ae8712",
+      "platform": "GitHub",
+      "sourceId": "github-music-research",
+      "sourceName": "GitHub · 音乐信息检索",
+      "category": "音乐科技",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": [
+        "AI 音乐",
+        "写作与研究",
+        "音乐制作"
+      ]
+    },
+    {
+      "title": "harletty/harletty-bridge",
+      "summary": "Dolby TrueHD / E-AC-3 (Atmos) / DTS:X / Auro3D / Eclipsa decoder bridge plugin for the Omniphony renderer",
+      "url": "https://github.com/harletty/harletty-bridge",
+      "publishedAt": "2027-01-01T07:33:26.000Z",
+      "dateLabel": "仓库更新",
+      "tags": [
+        "atmos",
+        "bridge",
+        "decoder",
+        "eac3",
+        "eclipsa",
+        "eclipsa-audio"
+      ],
+      "stars": 61,
+      "license": "GPL-3.0",
+      "id": "1da3d35ea5856acbc89d",
+      "platform": "GitHub",
+      "sourceId": "github-spatial-audio",
+      "sourceName": "GitHub · 空间音频",
+      "category": "音乐科技",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "topics": [
+        "空间音频"
+      ]
+    },
+    {
+      "title": "​文化體育及旅遊局局長出席「慶賀回歸三十載 2027香港龍獅節暨第九屆世界龍獅日」致辭（只有中文）",
+      "url": "https://www.info.gov.hk/gia/general/202701/01/P2027010100451.htm",
+      "summary": "以下是文化體育及旅遊局局長羅淑佩今日（一月一日）出席「慶賀回歸三十載 2027香港龍獅節暨第九屆世界龍獅日」的致辭全文： 陳鑑林榮譽召集人（香港龍獅節籌備委員會榮譽召集人）、顏汶羽召集人（香港龍獅節籌備委員會召集人）、郭長勇副部長（中央人民政府駐香港特別行政區聯絡辦公室九龍工作部副部長）、林建岳主席（香港旅遊發展局（旅發局）主席）、各位立法會議員、各位嘉賓、各位朋友： 大家新年進步、事事順利、心想事成。很高興在二○二七年第一日參與「慶賀回歸三十載 2027香港龍獅節暨第九屆世界龍獅日」。龍獅躍動寓意活力充沛、朝氣十",
+      "publishedAt": "2027-01-01T07:25:00.000Z",
+      "tags": [],
+      "id": "8c0f0e0ea3fd748e9248",
+      "platform": "官方资讯",
+      "sourceId": "hongkong-news",
+      "sourceName": "香港特区政府 · 新闻公报",
+      "category": "本地新闻",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "dateLabel": "原文",
+      "topics": [],
+      "region": "hongkong"
     },
     {
       "title": "rig-c/core",
@@ -859,238 +2124,6 @@
       "topics": []
     },
     {
-      "title": "NeverSight/NeverD",
-      "summary": "The AI-friendly binary analysis & decompilation engine — 1:1 lift, built on LLVM [WIP]",
-      "url": "https://github.com/NeverSight/NeverD",
-      "publishedAt": "2027-01-01T07:06:35.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "ai",
-        "binary-analysis",
-        "bpf",
-        "coff",
-        "compiler",
-        "decompiler"
-      ],
-      "stars": 590,
-      "license": "未声明或未识别，请核对仓库许可",
-      "id": "3d99907e08271ed1feb6",
-      "platform": "GitHub",
-      "sourceId": "github-ai",
-      "sourceName": "GitHub · AI 开源",
-      "category": "开源项目",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "CherryHQ/cherry-studio",
-      "summary": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
-      "url": "https://github.com/CherryHQ/cherry-studio",
-      "publishedAt": "2027-01-01T07:06:27.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "agent-skills",
-        "agent-workspace",
-        "ai-assistant",
-        "ai-automation",
-        "ai-chat",
-        "ai-workspace"
-      ],
-      "stars": 55034,
-      "license": "AGPL-3.0",
-      "id": "b1b1542da472edd24925",
-      "platform": "GitHub",
-      "sourceId": "github-skills",
-      "sourceName": "GitHub · Agent Skills",
-      "category": "Skills",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "Sagargupta16/awesome-mcp-servers",
-      "summary": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
-      "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
-      "publishedAt": "2027-01-01T07:06:24.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "ai",
-        "ai-tools",
-        "awesome",
-        "awesome-list",
-        "claude",
-        "llm"
-      ],
-      "stars": 1234,
-      "license": "CC0-1.0",
-      "id": "abc0893b9b5640945c12",
-      "platform": "GitHub",
-      "sourceId": "github-ai",
-      "sourceName": "GitHub · AI 开源",
-      "category": "开源项目",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "Interactive-Active-AI/NextTransformer",
-      "summary": ":sunrise: A comprehensive, cutting-edge open-source framework for next-generation Transformers/LLM, with compute-matched benchmarking and a platform for autonomous architecture research.",
-      "url": "https://github.com/Interactive-Active-AI/NextTransformer",
-      "publishedAt": "2027-01-01T07:06:13.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "auto-research",
-        "deep-learning",
-        "language-models",
-        "linear-attention",
-        "llm",
-        "looped-transformer"
-      ],
-      "stars": 532,
-      "license": "MIT",
-      "id": "c42b88e52dd1586a8e2c",
-      "platform": "GitHub",
-      "sourceId": "github-ai",
-      "sourceName": "GitHub · AI 开源",
-      "category": "开源项目",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": [
-        "实时交互",
-        "写作与研究"
-      ]
-    },
-    {
-      "title": "paperclipai/paperclip",
-      "summary": "The open-source app everyone uses to manage agents at work",
-      "url": "https://github.com/paperclipai/paperclip",
-      "publishedAt": "2027-01-01T07:05:40.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "acpx",
-        "agent-orchestration",
-        "agent-skills",
-        "agentic-ai",
-        "ai-agents",
-        "ai-engineering"
-      ],
-      "stars": 126006,
-      "license": "MIT",
-      "id": "a5e43b1572bfaf36e264",
-      "platform": "GitHub",
-      "sourceId": "github-skills",
-      "sourceName": "GitHub · Agent Skills",
-      "category": "Skills",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "Significant-Gravitas/AutoGPT",
-      "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "publishedAt": "2027-01-01T07:05:39.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "agentic-ai",
-        "agentic-workflow",
-        "agents",
-        "ai",
-        "ai-agent-builder",
-        "ai-agents"
-      ],
-      "stars": 188857,
-      "license": "未声明或未识别，请核对仓库许可",
-      "id": "7fc08de27bce1b0c7e7a",
-      "platform": "GitHub",
-      "sourceId": "github-workflows",
-      "sourceName": "GitHub · AI 工作流",
-      "category": "工作流",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": [
-        "写作与研究"
-      ]
-    },
-    {
-      "title": "unslothai/unsloth",
-      "summary": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "url": "https://github.com/unslothai/unsloth",
-      "publishedAt": "2027-01-01T07:05:39.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "agent",
-        "ai",
-        "chatgpt",
-        "deepseek",
-        "fine-tuning",
-        "gemma"
-      ],
-      "stars": 86296,
-      "license": "Apache-2.0",
-      "id": "1970f2aab6a882fb2b18",
-      "platform": "GitHub",
-      "sourceId": "github-ai",
-      "sourceName": "GitHub · AI 开源",
-      "category": "开源项目",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "TNT-Likely/PanWatch",
-      "summary": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港股/美股的 AI 盯盘、持仓分析、实时提醒与自动报告。",
-      "url": "https://github.com/TNT-Likely/PanWatch",
-      "publishedAt": "2027-01-01T07:05:34.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "a-share",
-        "agent",
-        "ai",
-        "ai-agent",
-        "akshare",
-        "deepseek"
-      ],
-      "stars": 2755,
-      "license": "MIT",
-      "id": "377ade1aa2fc908787e1",
-      "platform": "GitHub",
-      "sourceId": "github-ai",
-      "sourceName": "GitHub · AI 开源",
-      "category": "开源项目",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": [
-        "实时交互"
-      ]
-    },
-    {
-      "title": "makecindy/cindy",
-      "summary": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
-      "url": "https://github.com/makecindy/cindy",
-      "publishedAt": "2027-01-01T07:05:13.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "agent",
-        "ai-agent",
-        "ai-assistant",
-        "android",
-        "claude-code",
-        "codex"
-      ],
-      "stars": 11894,
-      "license": "Apache-2.0",
-      "id": "a012a4c93429343e30d1",
-      "platform": "GitHub",
-      "sourceId": "github-ai",
-      "sourceName": "GitHub · AI 开源",
-      "category": "开源项目",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
       "title": "Music-and-Culture-Technology-Lab/omnizart",
       "summary": "Omniscient Mozart, being able to transcribe everything in the music, including vocal, drum, chord, beat, instruments, and more.",
       "url": "https://github.com/Music-and-Culture-Technology-Lab/omnizart",
@@ -1104,502 +2137,19 @@
         "music-transcription",
         "vocal"
       ],
-      "stars": 2012,
+      "stars": 2013,
       "license": "MIT",
       "id": "427d1dbd5c4328ef23b0",
       "platform": "GitHub",
       "sourceId": "github-music-research",
       "sourceName": "GitHub · 音乐信息检索",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "AI 音乐",
         "写作与研究"
       ]
-    },
-    {
-      "title": "ZhouXing-AI/zhouxing-ppt-skill",
-      "summary": "Six presentation themes for AI agents: editable, offline HTML decks in English and Chinese, with PDF download, and PPTX in three themes.",
-      "url": "https://github.com/ZhouXing-AI/zhouxing-ppt-skill",
-      "publishedAt": "2027-01-01T07:03:58.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "agent-skills",
-        "claude-code",
-        "codex",
-        "html-slides",
-        "pdf",
-        "presentation"
-      ],
-      "stars": 73,
-      "license": "MIT",
-      "id": "cb057869fe505c37f179",
-      "platform": "GitHub",
-      "sourceId": "github-skills",
-      "sourceName": "GitHub · Agent Skills",
-      "category": "Skills",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "sgl-project/sglang",
-      "summary": "SGLang is a high-performance serving framework for large language models and multimodal models.",
-      "url": "https://github.com/sgl-project/sglang",
-      "publishedAt": "2027-01-01T07:03:49.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "attention",
-        "blackwell",
-        "cuda",
-        "deepseek",
-        "diffusion",
-        "glm"
-      ],
-      "stars": 40358,
-      "license": "Apache-2.0",
-      "id": "d831938b547e28348ca6",
-      "platform": "GitHub",
-      "sourceId": "github-ai",
-      "sourceName": "GitHub · AI 开源",
-      "category": "开源项目",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "AmaLS367/AmaFloat",
-      "summary": "Lossless BF16 weight compression and CUDA inference for LLMs in Rust. Bit-exact weights, ~33% less weight memory, and faster decoding.",
-      "url": "https://github.com/AmaLS367/AmaFloat",
-      "publishedAt": "2027-01-01T07:03:42.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "bf16",
-        "cuda",
-        "deep-learning",
-        "entropy-coding",
-        "gpu",
-        "gpu-acceleration"
-      ],
-      "stars": 252,
-      "license": "Apache-2.0",
-      "id": "a16bf9271552eb4471fd",
-      "platform": "GitHub",
-      "sourceId": "github-ai",
-      "sourceName": "GitHub · AI 开源",
-      "category": "开源项目",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "kajisho5/ffmpeg-skill",
-      "summary": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
-      "url": "https://github.com/kajisho5/ffmpeg-skill",
-      "publishedAt": "2027-01-01T07:03:12.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "audio-processing",
-        "captions",
-        "claude-code",
-        "codex"
-      ],
-      "stars": 19880,
-      "license": "未声明或未识别，请核对仓库许可",
-      "id": "bd036b2924d3b3d21ca3",
-      "platform": "GitHub",
-      "sourceId": "github-skills",
-      "sourceName": "GitHub · Agent Skills",
-      "category": "Skills",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": [
-        "AI 音乐"
-      ]
-    },
-    {
-      "title": "andrew-babo/muse4ai",
-      "summary": "Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with M",
-      "url": "https://github.com/andrew-babo/muse4ai",
-      "publishedAt": "2027-01-01T07:01:21.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "ai-employees",
-        "ai-workforce",
-        "automation",
-        "cli"
-      ],
-      "stars": 2985,
-      "license": "MIT",
-      "id": "c53462e8ac41702165ad",
-      "platform": "GitHub",
-      "sourceId": "github-skills",
-      "sourceName": "GitHub · Agent Skills",
-      "category": "Skills",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "JKHeadley/instar",
-      "summary": "Persistent Claude Code agents with scheduling, sessions, memory, and Telegram.",
-      "url": "https://github.com/JKHeadley/instar",
-      "publishedAt": "2027-01-01T06:57:34.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "agent-framework",
-        "agent-identity",
-        "agent-infrastructure",
-        "agent-memory",
-        "agent-skills",
-        "ai-agents"
-      ],
-      "stars": 88,
-      "license": "MIT",
-      "id": "f2ed32d449024a57c318",
-      "platform": "GitHub",
-      "sourceId": "github-skills",
-      "sourceName": "GitHub · Agent Skills",
-      "category": "Skills",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "SharpAI/SwiftLM",
-      "summary": "⚡ Native MLX Swift LLM inference server for Apple Silicon. OpenAI-compatible API, SSD streaming for 100B+ MoE models, TurboQuant KV cache compression, MACOS + iOS iPhone app.",
-      "url": "https://github.com/SharpAI/SwiftLM",
-      "publishedAt": "2027-01-01T06:57:07.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "apple-sili",
-        "inference",
-        "ios",
-        "llm",
-        "metal",
-        "mlx"
-      ],
-      "stars": 816,
-      "license": "MIT",
-      "id": "70417a69899d700996cc",
-      "platform": "GitHub",
-      "sourceId": "github-ai",
-      "sourceName": "GitHub · AI 开源",
-      "category": "开源项目",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "inkeep/openknowledge",
-      "summary": "Beautiful, AI-native markdown IDE and LLM wiki",
-      "url": "https://github.com/inkeep/openknowledge",
-      "publishedAt": "2027-01-01T06:56:57.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "2nd-brain",
-        "agent-skills",
-        "claude",
-        "codex",
-        "company-brain",
-        "docs"
-      ],
-      "stars": 5075,
-      "license": "GPL-3.0",
-      "id": "1894cd6d4a65a733c1bd",
-      "platform": "GitHub",
-      "sourceId": "github-skills",
-      "sourceName": "GitHub · Agent Skills",
-      "category": "Skills",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "n8n-io/n8n",
-      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "url": "https://github.com/n8n-io/n8n",
-      "publishedAt": "2027-01-01T06:56:14.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "ai",
-        "apis",
-        "automation",
-        "cli",
-        "data-flow",
-        "development"
-      ],
-      "stars": 216177,
-      "license": "未声明或未识别，请核对仓库许可",
-      "id": "c37165a31cd3fc399e84",
-      "platform": "GitHub",
-      "sourceId": "github-workflows",
-      "sourceName": "GitHub · AI 工作流",
-      "category": "工作流",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "heygen-com/hyperframes",
-      "summary": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "publishedAt": "2027-01-01T06:55:23.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "agent-skills",
-        "ai",
-        "ai-agents",
-        "ai-video",
-        "ai-video-editor",
-        "animation"
-      ],
-      "stars": 117745,
-      "license": "Apache-2.0",
-      "id": "6e18aa23e1f0d14413d5",
-      "platform": "GitHub",
-      "sourceId": "github-skills",
-      "sourceName": "GitHub · Agent Skills",
-      "category": "Skills",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "instruktlabs/kiln",
-      "summary": "Build and revise procedural 3D assets with your coding agent. Local MCP server, CLI and TypeScript engine with rendered review, editable source and GLB export.",
-      "url": "https://github.com/instruktlabs/kiln",
-      "publishedAt": "2027-01-01T06:55:00.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "3d",
-        "3d-assets",
-        "3d-modeling",
-        "agent-skills",
-        "agent-tools",
-        "ai-agents"
-      ],
-      "stars": 387,
-      "license": "MIT",
-      "id": "fda6156221425b857f38",
-      "platform": "GitHub",
-      "sourceId": "github-skills",
-      "sourceName": "GitHub · Agent Skills",
-      "category": "Skills",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "tedix-hq/tedix",
-      "summary": "A platform for agents, apps, and work. Coordinate people and AI agents with shared tasks, project knowledge, apps, and approvals.",
-      "url": "https://github.com/tedix-hq/tedix",
-      "publishedAt": "2027-01-01T06:55:00.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "cloudflare-workers",
-        "codex",
-        "developer-tools"
-      ],
-      "stars": 62,
-      "license": "AGPL-3.0",
-      "id": "ed11f1fdc23371bbbea4",
-      "platform": "GitHub",
-      "sourceId": "github-skills",
-      "sourceName": "GitHub · Agent Skills",
-      "category": "Skills",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "mgth/Omniphony",
-      "summary": "Real-time spatial / object-based audio rendering engine (VBAP + binaural) for multichannel and 3D audio — speakers or headphones.",
-      "url": "https://github.com/mgth/Omniphony",
-      "publishedAt": "2027-01-01T06:54:16.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "3d-audio",
-        "ambisonics",
-        "binaural",
-        "object-audio",
-        "rust",
-        "spatial-audio"
-      ],
-      "stars": 171,
-      "license": "GPL-3.0",
-      "id": "a1135635818ace078e3c",
-      "platform": "GitHub",
-      "sourceId": "github-spatial-audio",
-      "sourceName": "GitHub · 空间音频",
-      "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": [
-        "空间音频",
-        "实时交互"
-      ]
-    },
-    {
-      "title": "vespertineapp/Vespertine",
-      "summary": "Free, open-source, surround bit-perfect music player for Mac. Switches your DAC to every track's native format, plays DSD, Dolby Atmos, TrueHD and DTS, renders surround as Spatial Audio on AirPods, and catches fake hi-res files.",
-      "url": "https://github.com/vespertineapp/Vespertine",
-      "publishedAt": "2027-01-01T06:52:28.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "ac-4",
-        "audio-player",
-        "audiophile",
-        "bit-perfect",
-        "core-audio",
-        "dolby-atmos"
-      ],
-      "stars": 89,
-      "license": "GPL-3.0",
-      "id": "36772efa137679ff2c37",
-      "platform": "GitHub",
-      "sourceId": "github-spatial-audio",
-      "sourceName": "GitHub · 空间音频",
-      "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": [
-        "空间音频"
-      ]
-    },
-    {
-      "title": "atlan-oss/writing-skills",
-      "summary": "Procedural writing-style skills for AI agents: official frameworks (plain language, business writing, GOV.UK, AP style, STE-100, developer docs) + character voices. Agent Plugins 1.0.0, works in opencode, Claude Code, Codex.",
-      "url": "https://github.com/atlan-oss/writing-skills",
-      "publishedAt": "2027-01-01T06:51:03.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code-plugin",
-        "codex",
-        "gemini-cli-extension",
-        "skills"
-      ],
-      "stars": 78,
-      "license": "MIT",
-      "id": "8ec1d9fed5d95d33d3ca",
-      "platform": "GitHub",
-      "sourceId": "github-skills",
-      "sourceName": "GitHub · Agent Skills",
-      "category": "Skills",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": [
-        "写作与研究"
-      ]
-    },
-    {
-      "title": "garrytan/gstack",
-      "summary": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-      "url": "https://github.com/garrytan/gstack",
-      "publishedAt": "2027-01-01T06:49:10.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "code-review",
-        "codex"
-      ],
-      "stars": 146719,
-      "license": "MIT",
-      "id": "b321d228efd2bc14fda4",
-      "platform": "GitHub",
-      "sourceId": "github-skills",
-      "sourceName": "GitHub · Agent Skills",
-      "category": "Skills",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "Pinvou/pinvou-agent",
-      "summary": "Open-source desktop AI agent for tools, files, knowledge, workflows, and real deliverables.",
-      "url": "https://github.com/Pinvou/pinvou-agent",
-      "publishedAt": "2027-01-01T06:45:01.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "agent-client-protocol",
-        "agent-skills",
-        "agentic-ai",
-        "ai",
-        "ai-agent",
-        "ai-agents"
-      ],
-      "stars": 2947,
-      "license": "MIT",
-      "id": "75b90b8224bac171a5ab",
-      "platform": "GitHub",
-      "sourceId": "github-workflows",
-      "sourceName": "GitHub · AI 工作流",
-      "category": "工作流",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "simstudioai/sim",
-      "summary": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability.",
-      "url": "https://github.com/simstudioai/sim",
-      "publishedAt": "2027-01-01T06:44:03.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "agent-workflow",
-        "agentic-workflow",
-        "agents",
-        "ai",
-        "aiagents",
-        "anthropic"
-      ],
-      "stars": 30414,
-      "license": "Apache-2.0",
-      "id": "c0344b99cf81303436b4",
-      "platform": "GitHub",
-      "sourceId": "github-workflows",
-      "sourceName": "GitHub · AI 工作流",
-      "category": "工作流",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "pillumina/ascend-sleuth",
-      "summary": "Ascend Sleuth — 昇腾 NPU 训练与推理故障诊断知识库：按症状命中 case、用先验知识与源码分析定位根因，定位后进待审队列、批量升格回代码库。",
-      "url": "https://github.com/pillumina/ascend-sleuth",
-      "publishedAt": "2027-01-01T06:41:07.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "agent-skills",
-        "agentskills",
-        "ai-agents",
-        "aiops",
-        "ascend",
-        "ascend-npu"
-      ],
-      "stars": 127,
-      "license": "MIT",
-      "id": "c6243b02301e8035f869",
-      "platform": "GitHub",
-      "sourceId": "github-skills",
-      "sourceName": "GitHub · Agent Skills",
-      "category": "Skills",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
     },
     {
       "title": "文化體育及旅遊局局長出席第60屆工展會「瑞獅躍動・回歸三十載」致辭（只有中文）",
@@ -1612,38 +2162,11 @@
       "sourceId": "hongkong-news",
       "sourceName": "香港特区政府 · 新闻公报",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [],
       "region": "hongkong"
-    },
-    {
-      "title": "superuser404notfound/AetherEngine",
-      "summary": "Media player engine for iOS, tvOS, macOS and visionOS. FFmpeg demux, VideoToolbox / dav1d / libavcodec decode, live TV with DVR timeshift and hardware deinterlace, Dolby Atmos passthrough, lossless TrueHD and DTS:X height channels, HDR10 / HDR10+ / Dolby Visio",
-      "url": "https://github.com/superuser404notfound/AetherEngine",
-      "publishedAt": "2027-01-01T06:06:34.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "av1",
-        "avfoundation",
-        "dolby-atmos",
-        "dolby-vision",
-        "dvr",
-        "ffmpeg"
-      ],
-      "stars": 657,
-      "license": "未声明或未识别，请核对仓库许可",
-      "id": "e346bff54c889a087f74",
-      "platform": "GitHub",
-      "sourceId": "github-spatial-audio",
-      "sourceName": "GitHub · 空间音频",
-      "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": [
-        "空间音频"
-      ]
     },
     {
       "title": "Transilent/Better-Vocaloid-Workflow-Assistant",
@@ -1666,38 +2189,11 @@
       "sourceId": "github-audio-midi",
       "sourceName": "GitHub · 音频转 MIDI",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "AI 音乐",
         "音乐制作"
-      ]
-    },
-    {
-      "title": "Saurabh1616/Amplura-Windows",
-      "summary": "Per-app volume, output and audio effects on Windows, plus control of OnePlus, Oppo, Realme, Dizo, Samsung, Sony, Nothing and CMF earbuds. Unofficial Rust port of Amplura for Mac.",
-      "url": "https://github.com/Saurabh1616/Amplura-Windows",
-      "publishedAt": "2027-01-01T04:58:52.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "audio",
-        "audio-effects",
-        "audio-routing",
-        "autoeq",
-        "bluetooth",
-        "earbuds"
-      ],
-      "stars": 64,
-      "license": "MIT",
-      "id": "66db25bf75e95ae6d299",
-      "platform": "GitHub",
-      "sourceId": "github-spatial-audio",
-      "sourceName": "GitHub · 空间音频",
-      "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": [
-        "空间音频"
       ]
     },
     {
@@ -1711,7 +2207,7 @@
       "sourceId": "macau-news",
       "sourceName": "澳门特区政府 · 新闻",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -1730,7 +2226,7 @@
       "sourceId": "macau-news",
       "sourceName": "澳门特区政府 · 新闻",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -1749,7 +2245,7 @@
       "sourceId": "macau-news",
       "sourceName": "澳门特区政府 · 新闻",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -1768,7 +2264,7 @@
       "sourceId": "macau-news",
       "sourceName": "澳门特区政府 · 新闻",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [],
@@ -1806,96 +2302,19 @@
         "dj",
         "edm"
       ],
-      "stars": 104,
+      "stars": 105,
       "license": "Apache-2.0",
       "id": "8746e89a434c3a1be05a",
       "platform": "GitHub",
       "sourceId": "github-music-research",
       "sourceName": "GitHub · 音乐信息检索",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "AI 音乐",
         "写作与研究"
       ]
-    },
-    {
-      "title": "manor-os/manor-ai",
-      "summary": "Self-hosted AI workspace where teams run agents on their own documents, tasks and tools, with human approval required before an agent touches an outside system.",
-      "url": "https://github.com/manor-os/manor-ai",
-      "publishedAt": "2027-01-01T02:49:30.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "agentic-ai",
-        "ai",
-        "ai-agents",
-        "ai-workflows",
-        "ai-workspaces",
-        "business-automation"
-      ],
-      "stars": 138,
-      "license": "未声明或未识别，请核对仓库许可",
-      "id": "c8b23fd54334a9b01c4e",
-      "platform": "GitHub",
-      "sourceId": "github-workflows",
-      "sourceName": "GitHub · AI 工作流",
-      "category": "工作流",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "AaronZ345/ISDrama",
-      "summary": "Dataset and evaluation code of ISDrama(ACM-MM 2025): Immersive Spatial Drama Generation through Multimodal Prompting",
-      "url": "https://github.com/AaronZ345/ISDrama",
-      "publishedAt": "2027-01-01T02:43:01.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "binaural-rendering",
-        "dataset",
-        "drama",
-        "evaluation",
-        "spatial-audio",
-        "video"
-      ],
-      "stars": 238,
-      "license": "未声明或未识别，请核对仓库许可",
-      "id": "d8481322e9cb46946991",
-      "platform": "GitHub",
-      "sourceId": "github-spatial-audio",
-      "sourceName": "GitHub · 空间音频",
-      "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": [
-        "空间音频"
-      ]
-    },
-    {
-      "title": "cocofhu/grasp",
-      "summary": "Grasp helps you manage multiple projects and parallel coding agents in one visual workflow, so humans can understand faster and ship more.",
-      "url": "https://github.com/cocofhu/grasp",
-      "publishedAt": "2027-01-01T02:36:55.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "agent",
-        "ai",
-        "browser-automation",
-        "harness",
-        "harness-ai",
-        "harness-ci"
-      ],
-      "stars": 359,
-      "license": "MIT",
-      "id": "2cc3e2086a6f89e3c148",
-      "platform": "GitHub",
-      "sourceId": "github-workflows",
-      "sourceName": "GitHub · AI 工作流",
-      "category": "工作流",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
     },
     {
       "title": "灣仔區致命交通意外",
@@ -1908,7 +2327,7 @@
       "sourceId": "hongkong-news",
       "sourceName": "香港特区政府 · 新闻公报",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [],
@@ -1952,36 +2371,11 @@
       "sourceId": "hongkong-news",
       "sourceName": "香港特区政府 · 新闻公报",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [],
       "region": "hongkong"
-    },
-    {
-      "title": "henrydaum/second-brain",
-      "summary": "Second Brain is an AI agent framework that acts as an operating system, using a plugin system and microkernel architecture to expand its own capabilities while remaining secure.",
-      "url": "https://github.com/henrydaum/second-brain",
-      "publishedAt": "2027-01-01T01:02:23.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "agentic-ai",
-        "agentic-workflow",
-        "agents",
-        "ai",
-        "ai-agent",
-        "ai-agents"
-      ],
-      "stars": 709,
-      "license": "MIT",
-      "id": "49a3b23c653abfd61e79",
-      "platform": "GitHub",
-      "sourceId": "github-workflows",
-      "sourceName": "GitHub · AI 工作流",
-      "category": "工作流",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
     },
     {
       "title": "Intellectual property mediation",
@@ -1995,7 +2389,7 @@
       "sourceId": "uk-ipo",
       "sourceName": "英国知识产权局 · 动态",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "法律与版权"
@@ -2050,59 +2444,7 @@
       "sourceId": "github-workflows",
       "sourceName": "GitHub · AI 工作流",
       "category": "工作流",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "ttm/music",
-      "summary": "Extreme-fidelity sound synthesis in Python: notes, filters, noise, spatial audio, auditory stimuli, test signals and singing, computed sample by sample",
-      "url": "https://github.com/ttm/music",
-      "publishedAt": "2026-12-31T19:06:44.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "additive-synthesis",
-        "audio",
-        "binaural",
-        "binaural-beats",
-        "biosyncare",
-        "campanology"
-      ],
-      "stars": 74,
-      "license": "MIT",
-      "id": "86b581ae5e20951f25ea",
-      "platform": "GitHub",
-      "sourceId": "github-spatial-audio",
-      "sourceName": "GitHub · 空间音频",
-      "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": [
-        "空间音频"
-      ]
-    },
-    {
-      "title": "bytechefhq/bytechef",
-      "summary": "Open-source AI agents and workflow automation. Self-host or embed in your SaaS. Apache 2.0 alternative to n8n and Zapier.",
-      "url": "https://github.com/bytechefhq/bytechef",
-      "publishedAt": "2026-12-31T18:18:20.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "ai",
-        "ai-agents",
-        "api",
-        "automation",
-        "embedded-ipaas",
-        "hacktoberfest"
-      ],
-      "stars": 1092,
-      "license": "未声明或未识别，请核对仓库许可",
-      "id": "8fab7f8f1f4a757114f9",
-      "platform": "GitHub",
-      "sourceId": "github-workflows",
-      "sourceName": "GitHub · AI 工作流",
-      "category": "工作流",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -2134,86 +2476,6 @@
       ]
     },
     {
-      "title": "afjcjsbx/picoclaw",
-      "summary": "Ultra-lightweight, open-source, self-hosted personal AI assistant in Go for RISC-V, SBCs, and embedded systems. Active PicoClaw fork with WebUI, MCP, memory, multi-agent workflows, plugins, and chat apps.",
-      "url": "https://github.com/afjcjsbx/picoclaw",
-      "publishedAt": "2026-12-31T17:41:25.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "agent",
-        "ai",
-        "ai-agent",
-        "arm",
-        "edge-ai",
-        "embedded"
-      ],
-      "stars": 85,
-      "license": "MIT",
-      "id": "c8939df8f47b6405a4e5",
-      "platform": "GitHub",
-      "sourceId": "github-workflows",
-      "sourceName": "GitHub · AI 工作流",
-      "category": "工作流",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "qdTXTbp/FuFumidi",
-      "summary": "FuFumidi Offline MIDI workstation. Portable version online installer https://github.com/monologue82/FuInstaller FuFumidi离线 MIDI 工作站.便携版在线安装器https://github.com/monologue82/FuInstaller",
-      "url": "https://github.com/qdTXTbp/FuFumidi",
-      "publishedAt": "2026-12-31T17:39:45.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "audio-to-midi",
-        "basic-pitch",
-        "dawproject",
-        "demucs",
-        "desktop-app",
-        "electron"
-      ],
-      "stars": 42,
-      "license": "未声明或未识别，请核对仓库许可",
-      "id": "a1c156fa97abd0206b93",
-      "platform": "GitHub",
-      "sourceId": "github-audio-midi",
-      "sourceName": "GitHub · 音频转 MIDI",
-      "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": [
-        "AI 音乐",
-        "音乐制作"
-      ]
-    },
-    {
-      "title": "loteran/Arctis-Sound-Manager",
-      "summary": "SteelSeries headset manager for Linux — GG & Sonar alternative for Arctis: Sonar EQ with 330+ game presets, ChatMix, Game/Chat/Media mixer, spatial audio, sidetone, ANC, battery and OLED. Arctis Nova Pro Wireless & Wired, Nova Pro Omni, Nova Elite, Nova 7/7P/5",
-      "url": "https://github.com/loteran/Arctis-Sound-Manager",
-      "publishedAt": "2026-12-31T16:51:45.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "arctis",
-        "arctis-nova-pro",
-        "arctis-nova-pro-wireless",
-        "bazzite",
-        "chatmix",
-        "equalizer"
-      ],
-      "stars": 260,
-      "license": "未声明或未识别，请核对仓库许可",
-      "id": "29c0389da759afaeb8ee",
-      "platform": "GitHub",
-      "sourceId": "github-spatial-audio",
-      "sourceName": "GitHub · 空间音频",
-      "category": "音乐科技",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
-      "kind": "collected",
-      "topics": [
-        "空间音频"
-      ]
-    },
-    {
       "title": "“政银协同稳预期 金融赋能促发展——金融支持珠海高质量发展”战略合作签约仪式在广州举行",
       "url": "https://www.zhuhai.gov.cn/xw/xwzx/zhyw/content/post_3972278.html",
       "publishedAt": "2026-12-31T16:00:00.000Z",
@@ -2224,7 +2486,7 @@
       "sourceId": "zhuhai-news",
       "sourceName": "珠海市政府 · 珠海要闻",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "tags": [],
       "kind": "collected",
       "dateLabel": "原文",
@@ -2244,7 +2506,7 @@
       "sourceId": "zhuhai-news",
       "sourceName": "珠海市政府 · 珠海要闻",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "tags": [],
       "kind": "collected",
       "dateLabel": "原文",
@@ -2262,7 +2524,7 @@
       "sourceId": "zhuhai-news",
       "sourceName": "珠海市政府 · 珠海要闻",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "tags": [],
       "kind": "collected",
       "dateLabel": "原文",
@@ -2289,7 +2551,7 @@
       "sourceId": "github-music-research",
       "sourceName": "GitHub · 音乐信息检索",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "AI 音乐",
@@ -2310,7 +2572,7 @@
       "sourceId": "uk-dsit",
       "sourceName": "英国DSIT · 科技与AI政策",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [],
       "jurisdiction": "英国"
@@ -2388,7 +2650,7 @@
       "sourceId": "hongkong-news",
       "sourceName": "香港特区政府 · 新闻公报",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [],
@@ -2467,7 +2729,7 @@
       "sourceId": "github-workflows",
       "sourceName": "GitHub · AI 工作流",
       "category": "工作流",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -2502,7 +2764,7 @@
       "sourceId": "uk-dsit",
       "sourceName": "英国DSIT · 科技与AI政策",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [],
       "jurisdiction": "英国"
@@ -2518,7 +2780,7 @@
       "sourceId": "hongkong-news",
       "sourceName": "香港特区政府 · 新闻公报",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [],
@@ -2535,7 +2797,7 @@
       "sourceId": "hongkong-news",
       "sourceName": "香港特区政府 · 新闻公报",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [],
@@ -2561,7 +2823,7 @@
       "sourceId": "github-music-research",
       "sourceName": "GitHub · 音乐信息检索",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "AI 音乐",
@@ -2571,7 +2833,7 @@
     {
       "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
       "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "summary": "Hacker News 社区讨论，收录时 507 点、516 条评论。摘要与观点请以原文为准。",
+      "summary": "Hacker News 社区讨论，收录时 528 点、543 条评论。摘要与观点请以原文为准。",
       "publishedAt": "2026-12-31T09:16:33.000Z",
       "tags": [
         "社区讨论"
@@ -2582,7 +2844,7 @@
       "sourceId": "hn-ai",
       "sourceName": "Hacker News · AI 讨论",
       "category": "社区热议",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -2598,7 +2860,7 @@
       "sourceId": "hongkong-news",
       "sourceName": "香港特区政府 · 新闻公报",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -2617,7 +2879,7 @@
       "sourceId": "hongkong-news",
       "sourceName": "香港特区政府 · 新闻公报",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -2672,7 +2934,7 @@
       "sourceId": "hongkong-news",
       "sourceName": "香港特区政府 · 新闻公报",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -2813,7 +3075,7 @@
       "sourceId": "github-workflows",
       "sourceName": "GitHub · AI 工作流",
       "category": "工作流",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -2854,23 +3116,6 @@
         "法律与版权"
       ],
       "region": "macau"
-    },
-    {
-      "title": "「創科產業引導基金」首隻子基金正式成立及啓動（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100287.htm",
-      "summary": "創新科技及工業局今日（十二月三十一日）宣布，首隻「創科產業引導基金」（引導基金）子基金正式成立及啓動，創新科技署與大灣區發展基金管理有限公司就設立「大灣區創新科技產業投資基金」舉行簽約儀式。 在創新科技及工業局局長孫東教授、大灣區共同家園投資有限公司總裁胡章宏博士及工業專員（創新及科技）葛明博士的見證下，署理創新科技署署長哈夢飛與大灣區發展基金管理有限公司總經理殷聰代表雙方簽署協議。該首隻基金規模將達40億元，其中政府出資10億元，其餘30億元從市場募得。 孫東教授表示：「引導基金堅持市場化運作，特區政府則負責制定",
-      "publishedAt": "2026-12-31T04:46:00.000Z",
-      "tags": [],
-      "id": "356d75d06b8ad42d75b8",
-      "platform": "官方资讯",
-      "sourceId": "hongkong-news",
-      "sourceName": "香港特区政府 · 新闻公报",
-      "category": "本地新闻",
-      "collectedAt": "2026-12-31T06:40:24.552Z",
-      "kind": "collected",
-      "dateLabel": "原文",
-      "topics": [],
-      "region": "hongkong"
     },
     {
       "title": "鸟瞰90年代小城蜕变 以影像定格城市记忆 澳门记忆推出 “遨翔天际──昔日澳门高空摄影” 网上展览",
@@ -2922,14 +3167,14 @@
         "gradio",
         "midi"
       ],
-      "stars": 456,
+      "stars": 457,
       "license": "MIT",
       "id": "a7fb24973e445da888bc",
       "platform": "GitHub",
       "sourceId": "github-audio-midi",
       "sourceName": "GitHub · 音频转 MIDI",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "AI 音乐",
@@ -2962,6 +3207,22 @@
       "topics": []
     },
     {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "summary": "",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "tags": [],
+      "id": "bd9980bea6647d2dc4f8",
+      "platform": "官方博客",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face",
+      "category": "AI 动态",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
+      "kind": "collected",
+      "dateLabel": "原文",
+      "topics": []
+    },
+    {
       "title": "Preview iOS apps in Codex Cloud",
       "url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
       "summary": "You can now prototype and preview iPhone apps from your iPhone. On desktop or mobile, describe your iOS app idea in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required. Previews support iPhone and",
@@ -2973,7 +3234,7 @@
       "sourceId": "yt-openai",
       "sourceName": "OpenAI · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -2993,7 +3254,7 @@
       "sourceId": "github-music-research",
       "sourceName": "GitHub · 音乐信息检索",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "AI 音乐",
@@ -3038,7 +3299,7 @@
       "sourceId": "fed-news",
       "sourceName": "美联储 · 新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -3067,7 +3328,7 @@
       "sourceId": "github-audio-midi",
       "sourceName": "GitHub · 音频转 MIDI",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "AI 音乐",
@@ -3077,7 +3338,7 @@
     {
       "title": "SpaceX used Anthropic AI to train Grok",
       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "summary": "Hacker News 社区讨论，收录时 562 点、446 条评论。摘要与观点请以原文为准。",
+      "summary": "Hacker News 社区讨论，收录时 569 点、447 条评论。摘要与观点请以原文为准。",
       "publishedAt": "2026-12-30T18:09:34.000Z",
       "tags": [
         "社区讨论"
@@ -3088,7 +3349,7 @@
       "sourceId": "hn-ai",
       "sourceName": "Hacker News · AI 讨论",
       "category": "社区热议",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -3151,7 +3412,7 @@
       "sourceId": "hkma-news",
       "sourceName": "香港金管局 · 新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -3170,7 +3431,7 @@
       "sourceId": "hkma-news",
       "sourceName": "香港金管局 · 新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -3189,7 +3450,7 @@
       "sourceId": "hkma-news",
       "sourceName": "香港金管局 · 新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -3208,7 +3469,7 @@
       "sourceId": "hkma-news",
       "sourceName": "香港金管局 · 新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -3227,7 +3488,7 @@
       "sourceId": "hkma-news",
       "sourceName": "香港金管局 · 新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -3247,7 +3508,7 @@
       "sourceId": "uk-cma",
       "sourceName": "英国CMA · 平台与竞争监管",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "法律与版权"
@@ -3287,7 +3548,7 @@
       "sourceId": "derivative-community",
       "sourceName": "TouchDesigner · 官方社区讨论",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "社区发帖",
       "topics": [
@@ -3345,85 +3606,12 @@
       "sourceId": "uk-ipo",
       "sourceName": "英国知识产权局 · 动态",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "法律与版权"
       ],
       "jurisdiction": "英国"
-    },
-    {
-      "title": "dlepaux/realtime-bpm-analyzer",
-      "summary": "Tempo (BPM) detection for the browser with the Web Audio API: files, streams, the microphone or any audio node, live as the audio plays. Also runs in Node, Bun and Deno, from a CLI and an MCP server, and in Python and Java. TypeScript, zero dependencies.",
-      "url": "https://github.com/dlepaux/realtime-bpm-analyzer",
-      "publishedAt": "2026-12-30T03:28:24.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "analyzer",
-        "audio",
-        "audio-analysis",
-        "audiobuffer",
-        "audiocontext",
-        "audionode"
-      ],
-      "stars": 343,
-      "license": "Apache-2.0",
-      "id": "b0dfcc28e3d177b42eff",
-      "platform": "GitHub",
-      "sourceId": "github-music-research",
-      "sourceName": "GitHub · 音乐信息检索",
-      "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": [
-        "AI 音乐",
-        "写作与研究"
-      ]
-    },
-    {
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "summary": "",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "tags": [],
-      "id": "bd9980bea6647d2dc4f8",
-      "platform": "官方博客",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face",
-      "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "dateLabel": "原文",
-      "topics": []
-    },
-    {
-      "title": "Metacreation-Lab/MIDI-GPT",
-      "summary": "GPT-2 transformer for controllable, multitrack symbolic music generation",
-      "url": "https://github.com/Metacreation-Lab/MIDI-GPT",
-      "publishedAt": "2026-12-29T23:04:11.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "computer-music",
-        "cpp",
-        "deep-learning",
-        "generative-ai",
-        "gpt2",
-        "midi"
-      ],
-      "stars": 136,
-      "license": "MIT",
-      "id": "6d2bc9bf4c62a5ae8712",
-      "platform": "GitHub",
-      "sourceId": "github-music-research",
-      "sourceName": "GitHub · 音乐信息检索",
-      "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": [
-        "AI 音乐",
-        "写作与研究",
-        "音乐制作"
-      ]
     },
     {
       "title": "Loricetin07/baby-audio-pitch-drift",
@@ -3466,31 +3654,13 @@
       "sourceId": "fed-news",
       "sourceName": "美联储 · 新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
         "金融观察"
       ],
       "jurisdiction": "美国"
-    },
-    {
-      "title": "RSSHub v2026.12.29-9044.gdf3a2ba",
-      "summary": "Source commit: df3a2bace3553cc028cb9c175b037706e884811b Changes since v2026.12.29-9043.g10afd37: - df3a2ba feat(route): add costco (#24396) Published multi-platform images: - ghcr.io/diygod/rsshub:df3a2bace3553cc028cb9c175b037706e884811b - ghcr.io/diygod/rsshu",
-      "url": "https://github.com/DIYgod/RSSHub/releases/tag/v2026.12.29-9044.gdf3a2ba",
-      "publishedAt": "2026-12-29T18:46:22.000Z",
-      "dateLabel": "正式发行",
-      "tags": [
-        "v2026.12.29-9044.gdf3a2ba"
-      ],
-      "id": "4268814e002b34ed22e7",
-      "platform": "GitHub",
-      "sourceId": "rsshub-releases",
-      "sourceName": "RSSHub · 正式发行",
-      "category": "工作流",
-      "collectedAt": "2026-12-30T19:39:59.293Z",
-      "kind": "collected",
-      "topics": []
     },
     {
       "title": "阮國恒談應對不斷演變的網絡風險",
@@ -3503,7 +3673,7 @@
       "sourceId": "hkma-insight",
       "sourceName": "香港金管局 · 汇思",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -3522,7 +3692,7 @@
       "sourceId": "macau-culture",
       "sourceName": "澳门文化局 · 新闻",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "tags": [],
       "kind": "collected",
       "dateLabel": "原文",
@@ -3594,7 +3764,7 @@
       "sourceId": "hkma-news",
       "sourceName": "香港金管局 · 新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -3631,49 +3801,13 @@
       "sourceId": "hkma-news",
       "sourceName": "香港金管局 · 新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
         "金融观察"
       ],
       "jurisdiction": "香港"
-    },
-    {
-      "title": "RSSHub v2026.12.29-9043.g10afd37",
-      "summary": "Source commit: 10afd37fa6953f5e0aa430d590be2e8f7af949a6 Changes since v2026.12.29-9042.gfbf8a8b: - 10afd37 fix(route/yahoo): read article text from the new page layout (#24394) Published multi-platform images: - ghcr.io/diygod/rsshub:10afd37fa6953f5e0aa430d590",
-      "url": "https://github.com/DIYgod/RSSHub/releases/tag/v2026.12.29-9043.g10afd37",
-      "publishedAt": "2026-12-29T15:32:41.000Z",
-      "dateLabel": "正式发行",
-      "tags": [
-        "v2026.12.29-9043.g10afd37"
-      ],
-      "id": "aa4bdfe61292ce2e5cd3",
-      "platform": "GitHub",
-      "sourceId": "rsshub-releases",
-      "sourceName": "RSSHub · 正式发行",
-      "category": "工作流",
-      "collectedAt": "2026-12-30T06:43:28.844Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "RSSHub v2026.12.29-9042.gfbf8a8b",
-      "summary": "Source commit: fbf8a8b7d76c18dd3eee3393b2a222b1f8af55e9 Changes since v2026.12.29-9041.gec3174f: - fbf8a8b feat(route): add Supreme People’s Court of China feeds (#24393) Published multi-platform images: - ghcr.io/diygod/rsshub:fbf8a8b7d76c18dd3eee3393b2a222b1",
-      "url": "https://github.com/DIYgod/RSSHub/releases/tag/v2026.12.29-9042.gfbf8a8b",
-      "publishedAt": "2026-12-29T15:17:42.000Z",
-      "dateLabel": "正式发行",
-      "tags": [
-        "v2026.12.29-9042.gfbf8a8b"
-      ],
-      "id": "e8a4c631e67995f09636",
-      "platform": "GitHub",
-      "sourceId": "rsshub-releases",
-      "sourceName": "RSSHub · 正式发行",
-      "category": "工作流",
-      "collectedAt": "2026-12-30T06:43:28.844Z",
-      "kind": "collected",
-      "topics": []
     },
     {
       "title": "60 of our biggest announcements in 2026",
@@ -3691,7 +3825,7 @@
       "sourceId": "google-ai",
       "sourceName": "Google AI",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -3712,7 +3846,7 @@
       "sourceId": "google-ai",
       "sourceName": "Google AI",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -3720,7 +3854,7 @@
     {
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "summary": "Hacker News 社区讨论，收录时 726 点、423 条评论。摘要与观点请以原文为准。",
+      "summary": "Hacker News 社区讨论，收录时 727 点、423 条评论。摘要与观点请以原文为准。",
       "publishedAt": "2026-12-29T11:37:46.000Z",
       "tags": [
         "社区讨论"
@@ -3731,7 +3865,7 @@
       "sourceId": "hn-ai",
       "sourceName": "Hacker News · AI 讨论",
       "category": "社区热议",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -3756,51 +3890,6 @@
       "topics": []
     },
     {
-      "title": "RSSHub v2026.12.29-9041.gec3174f",
-      "summary": "Source commit: ec3174f1e3d721ced874e334f0a6b46c4f4fb6a7 Changes since v2026.12.29-9040.ga965ca0: - ec3174f feat(route): expand Xiamen University School of Economics feeds (#24392) - 3303ed2 chore(nix): update dependencies hash to sha256-aexvKlSJiJA+MSjgjkEYp1n",
-      "url": "https://github.com/DIYgod/RSSHub/releases/tag/v2026.12.29-9041.gec3174f",
-      "publishedAt": "2026-12-29T11:13:55.000Z",
-      "dateLabel": "正式发行",
-      "tags": [
-        "v2026.12.29-9041.gec3174f"
-      ],
-      "id": "eaae6c48259a862e27cf",
-      "platform": "GitHub",
-      "sourceId": "rsshub-releases",
-      "sourceName": "RSSHub · 正式发行",
-      "category": "工作流",
-      "collectedAt": "2026-12-29T20:05:04.736Z",
-      "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "harletty/harletty-bridge",
-      "summary": "Dolby TrueHD / E-AC-3 (Atmos) / DTS:X / Auro3D / Eclipsa decoder bridge plugin for the Omniphony renderer",
-      "url": "https://github.com/harletty/harletty-bridge",
-      "publishedAt": "2026-12-29T10:21:39.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "atmos",
-        "bridge",
-        "decoder",
-        "eac3",
-        "eclipsa",
-        "eclipsa-audio"
-      ],
-      "stars": 60,
-      "license": "GPL-3.0",
-      "id": "1da3d35ea5856acbc89d",
-      "platform": "GitHub",
-      "sourceId": "github-spatial-audio",
-      "sourceName": "GitHub · 空间音频",
-      "category": "音乐科技",
-      "collectedAt": "2026-12-29T20:05:04.736Z",
-      "kind": "collected",
-      "topics": [
-        "空间音频"
-      ]
-    },
-    {
       "title": "Natooz/MidiTok",
       "summary": "MIDI / symbolic music tokenizers for Deep Learning models 🎶",
       "url": "https://github.com/Natooz/MidiTok",
@@ -3821,7 +3910,7 @@
       "sourceId": "github-music-research",
       "sourceName": "GitHub · 音乐信息检索",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "AI 音乐",
@@ -3859,7 +3948,7 @@
     {
       "title": "Every \"rogue AI\" incident was prompted to go rogue",
       "url": "https://emeraldbook.org/news/dec-2526-2/",
-      "summary": "Hacker News 社区讨论，收录时 476 点、248 条评论。摘要与观点请以原文为准。",
+      "summary": "Hacker News 社区讨论，收录时 478 点、248 条评论。摘要与观点请以原文为准。",
       "publishedAt": "2026-12-29T04:13:21.000Z",
       "tags": [
         "社区讨论"
@@ -3870,27 +3959,9 @@
       "sourceId": "hn-ai",
       "sourceName": "Hacker News · AI 讨论",
       "category": "社区热议",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
-      "topics": []
-    },
-    {
-      "title": "RSSHub v2026.12.29-9040.ga965ca0",
-      "summary": "Source commit: a965ca054f39bee46397afca11ae9f1e0c35136b Changes since v2026.12.29-9039.g13ddd08: - a965ca0 perf(route/bilibili): do not open the browser for a refused video list - cce33bf perf(route/bilibili): remember for an hour that the video list or the we",
-      "url": "https://github.com/DIYgod/RSSHub/releases/tag/v2026.12.29-9040.ga965ca0",
-      "publishedAt": "2026-12-29T03:09:14.000Z",
-      "dateLabel": "正式发行",
-      "tags": [
-        "v2026.12.29-9040.ga965ca0"
-      ],
-      "id": "e97335ab9b5224c9373c",
-      "platform": "GitHub",
-      "sourceId": "rsshub-releases",
-      "sourceName": "RSSHub · 正式发行",
-      "category": "工作流",
-      "collectedAt": "2026-12-29T20:05:04.736Z",
-      "kind": "collected",
       "topics": []
     },
     {
@@ -3906,7 +3977,7 @@
       "sourceId": "derivative-community",
       "sourceName": "TouchDesigner · 官方社区讨论",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "社区发帖",
       "topics": [
@@ -3952,7 +4023,7 @@
       "sourceId": "macau-culture",
       "sourceName": "澳门文化局 · 新闻",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "tags": [],
       "kind": "collected",
       "dateLabel": "原文",
@@ -3970,7 +4041,7 @@
       "sourceId": "macau-culture",
       "sourceName": "澳门文化局 · 新闻",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "tags": [],
       "kind": "collected",
       "dateLabel": "原文",
@@ -3993,7 +4064,7 @@
       "sourceId": "google-ai",
       "sourceName": "Google AI",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -4009,7 +4080,7 @@
       "sourceId": "macau-culture",
       "sourceName": "澳门文化局 · 新闻",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "tags": [],
       "kind": "collected",
       "dateLabel": "原文",
@@ -4029,7 +4100,7 @@
       "sourceId": "hkma-news",
       "sourceName": "香港金管局 · 新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -4048,7 +4119,7 @@
       "sourceId": "hkma-news",
       "sourceName": "香港金管局 · 新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -4070,7 +4141,7 @@
       "sourceId": "hn-ai",
       "sourceName": "Hacker News · AI 讨论",
       "category": "社区热议",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -4078,7 +4149,7 @@
     {
       "title": "US launches airstrikes on Cuba",
       "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-      "summary": "Hacker News 社区讨论，收录时 1158 点、2432 条评论。摘要与观点请以原文为准。",
+      "summary": "Hacker News 社区讨论，收录时 1158 点、2435 条评论。摘要与观点请以原文为准。",
       "publishedAt": "2026-12-28T07:39:31.000Z",
       "tags": [
         "社区讨论"
@@ -4089,7 +4160,7 @@
       "sourceId": "hn-ai",
       "sourceName": "Hacker News · AI 讨论",
       "category": "社区热议",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -4108,7 +4179,7 @@
       "sourceId": "hn-ai",
       "sourceName": "Hacker News · AI 讨论",
       "category": "社区热议",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -4163,7 +4234,7 @@
       "sourceId": "hn-ai",
       "sourceName": "Hacker News · AI 讨论",
       "category": "社区热议",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -4171,7 +4242,7 @@
     {
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
       "url": "https://www.nippon.com/en/articles/-/58275",
-      "summary": "Hacker News 社区讨论，收录时 580 点、282 条评论。摘要与观点请以原文为准。",
+      "summary": "Hacker News 社区讨论，收录时 581 点、283 条评论。摘要与观点请以原文为准。",
       "publishedAt": "2026-12-27T09:16:39.000Z",
       "tags": [
         "社区讨论"
@@ -4182,7 +4253,7 @@
       "sourceId": "hn-ai",
       "sourceName": "Hacker News · AI 讨论",
       "category": "社区热议",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -4229,7 +4300,7 @@
       "sourceId": "hn-ai",
       "sourceName": "Hacker News · AI 讨论",
       "category": "社区热议",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -4237,7 +4308,7 @@
     {
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "summary": "Hacker News 社区讨论，收录时 1208 点、479 条评论。摘要与观点请以原文为准。",
+      "summary": "Hacker News 社区讨论，收录时 1208 点、480 条评论。摘要与观点请以原文为准。",
       "publishedAt": "2026-12-26T16:19:19.000Z",
       "tags": [
         "社区讨论"
@@ -4248,7 +4319,7 @@
       "sourceId": "hn-ai",
       "sourceName": "Hacker News · AI 讨论",
       "category": "社区热议",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -4366,7 +4437,7 @@
       "sourceId": "yt-openai",
       "sourceName": "OpenAI · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "实时交互"
@@ -4386,27 +4457,8 @@
       "sourceId": "crawl4ai-releases",
       "sourceName": "Crawl4AI · 正式发行",
       "category": "工作流",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
-      "topics": []
-    },
-    {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "summary": "Hacker News 社区讨论，收录时 1288 点、760 条评论。摘要与观点请以原文为准。",
-      "publishedAt": "2026-12-24T11:33:09.000Z",
-      "tags": [
-        "社区讨论"
-      ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
-      "id": "fd9eeb21f7a3e12f1fad",
-      "platform": "Hacker News",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI 讨论",
-      "category": "社区热议",
-      "collectedAt": "2026-12-31T06:40:24.552Z",
-      "kind": "collected",
-      "dateLabel": "原文",
       "topics": []
     },
     {
@@ -4420,7 +4472,7 @@
       "sourceId": "ecb-news",
       "sourceName": "欧洲央行 · 新闻与讲话",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -4442,7 +4494,7 @@
       "sourceId": "miniflux-releases",
       "sourceName": "Miniflux · 正式发行",
       "category": "工作流",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -4458,7 +4510,7 @@
       "sourceId": "yt-openai",
       "sourceName": "OpenAI · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -4474,7 +4526,7 @@
       "sourceId": "yt-openai",
       "sourceName": "OpenAI · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -4489,7 +4541,7 @@
       "sourceId": "hkma-scam-alert",
       "sourceName": "香港金管局 · 防骗提醒",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -4508,7 +4560,7 @@
       "sourceId": "hkma-news",
       "sourceName": "香港金管局 · 新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -4546,7 +4598,7 @@
       "sourceId": "uk-cma",
       "sourceName": "英国CMA · 平台与竞争监管",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "法律与版权"
@@ -4567,7 +4619,7 @@
       "sourceId": "uk-cma",
       "sourceName": "英国CMA · 平台与竞争监管",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "法律与版权"
@@ -4586,7 +4638,7 @@
       "sourceId": "uk-cma",
       "sourceName": "英国CMA · 平台与竞争监管",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "法律与版权"
@@ -4607,7 +4659,7 @@
       "sourceId": "uk-ipo",
       "sourceName": "英国知识产权局 · 动态",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "法律与版权"
@@ -4627,7 +4679,7 @@
       "sourceId": "derivative-community",
       "sourceName": "TouchDesigner · 官方社区讨论",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "社区发帖",
       "topics": [
@@ -4649,7 +4701,7 @@
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -4669,7 +4721,7 @@
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -4687,7 +4739,7 @@
       "sourceId": "derivative-community",
       "sourceName": "TouchDesigner · 官方社区讨论",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "社区发帖",
       "topics": [
@@ -4708,7 +4760,7 @@
       "sourceId": "derivative-community",
       "sourceName": "TouchDesigner · 官方社区讨论",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "社区发帖",
       "topics": [
@@ -4729,7 +4781,7 @@
       "sourceId": "yt-openai",
       "sourceName": "OpenAI · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -4745,7 +4797,7 @@
       "sourceId": "yt-openai",
       "sourceName": "OpenAI · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "金融观察"
@@ -4763,7 +4815,7 @@
       "sourceId": "yt-openai",
       "sourceName": "OpenAI · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "金融观察"
@@ -4781,7 +4833,7 @@
       "sourceId": "yt-openai",
       "sourceName": "OpenAI · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "写作与研究"
@@ -4800,7 +4852,7 @@
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -4820,7 +4872,7 @@
       "sourceId": "derivative-community",
       "sourceName": "TouchDesigner · 官方社区讨论",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "社区发帖",
       "topics": [
@@ -4887,7 +4939,7 @@
       "sourceId": "hkma-circulars",
       "sourceName": "香港金管局 · 监管通告",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -4907,7 +4959,7 @@
       "sourceId": "hkma-scam-alert",
       "sourceName": "香港金管局 · 防骗提醒",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -4926,7 +4978,7 @@
       "sourceId": "hkma-scam-alert",
       "sourceName": "香港金管局 · 防骗提醒",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -4984,7 +5036,7 @@
       "sourceId": "uk-ipo",
       "sourceName": "英国知识产权局 · 动态",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "法律与版权"
@@ -5003,7 +5055,7 @@
       "sourceId": "uk-ipo",
       "sourceName": "英国知识产权局 · 动态",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "法律与版权"
@@ -5022,7 +5074,7 @@
       "sourceId": "uk-cma",
       "sourceName": "英国CMA · 平台与竞争监管",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "法律与版权"
@@ -5042,7 +5094,7 @@
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -5059,7 +5111,7 @@
       "sourceId": "uk-cma",
       "sourceName": "英国CMA · 平台与竞争监管",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "法律与版权"
@@ -5079,7 +5131,7 @@
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -5099,7 +5151,7 @@
       "sourceId": "fed-news",
       "sourceName": "美联储 · 新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -5119,7 +5171,7 @@
       "sourceId": "yt-openai",
       "sourceName": "OpenAI · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -5134,7 +5186,7 @@
       "sourceId": "huggingface",
       "sourceName": "Hugging Face",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -5151,7 +5203,7 @@
       "sourceId": "yt-openai",
       "sourceName": "OpenAI · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -5166,7 +5218,7 @@
       "sourceId": "huggingface",
       "sourceName": "Hugging Face",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -5183,7 +5235,7 @@
       "sourceId": "uk-ipo",
       "sourceName": "英国知识产权局 · 动态",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "法律与版权"
@@ -5201,7 +5253,7 @@
       "sourceId": "sec-news",
       "sourceName": "美国SEC · 监管新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -5226,7 +5278,7 @@
       "sourceId": "google-ai",
       "sourceName": "Google AI",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -5242,7 +5294,7 @@
       "sourceId": "hkma-scam-alert",
       "sourceName": "香港金管局 · 防骗提醒",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -5261,7 +5313,7 @@
       "sourceId": "hkma-scam-alert",
       "sourceName": "香港金管局 · 防骗提醒",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -5388,7 +5440,7 @@
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -5407,7 +5459,7 @@
       "sourceId": "uk-dsit",
       "sourceName": "英国DSIT · 科技与AI政策",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [],
       "jurisdiction": "英国"
@@ -5424,7 +5476,7 @@
       "sourceId": "uk-cma",
       "sourceName": "英国CMA · 平台与竞争监管",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "法律与版权"
@@ -5442,7 +5494,7 @@
       "sourceId": "ecb-news",
       "sourceName": "欧洲央行 · 新闻与讲话",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -5461,7 +5513,7 @@
       "sourceId": "ecb-news",
       "sourceName": "欧洲央行 · 新闻与讲话",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -5482,7 +5534,7 @@
       "sourceId": "uk-ipo",
       "sourceName": "英国知识产权局 · 动态",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "法律与版权"
@@ -5501,7 +5553,7 @@
       "sourceId": "uk-dsit",
       "sourceName": "英国DSIT · 科技与AI政策",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [],
       "jurisdiction": "英国"
@@ -5519,7 +5571,7 @@
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -5539,7 +5591,7 @@
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -5576,7 +5628,7 @@
       "sourceId": "ecb-news",
       "sourceName": "欧洲央行 · 新闻与讲话",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -5597,7 +5649,7 @@
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -5617,7 +5669,7 @@
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -5670,7 +5722,7 @@
       "sourceId": "sec-news",
       "sourceName": "美国SEC · 监管新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -5735,7 +5787,7 @@
       "sourceId": "uk-dsit",
       "sourceName": "英国DSIT · 科技与AI政策",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [],
       "jurisdiction": "英国"
@@ -5771,7 +5823,7 @@
       "sourceId": "native-instruments",
       "sourceName": "Native Instruments · 官方博客",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "音乐制作"
@@ -5792,7 +5844,7 @@
       "sourceId": "uk-dsit",
       "sourceName": "英国DSIT · 科技与AI政策",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [],
       "jurisdiction": "英国"
@@ -5808,7 +5860,7 @@
       "sourceId": "macau-culture",
       "sourceName": "澳门文化局 · 新闻",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "tags": [],
       "kind": "collected",
       "dateLabel": "原文",
@@ -5830,7 +5882,7 @@
       "sourceId": "google-ai",
       "sourceName": "Google AI",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -5851,7 +5903,7 @@
       "sourceId": "uk-cma",
       "sourceName": "英国CMA · 平台与竞争监管",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "法律与版权"
@@ -5869,7 +5921,7 @@
       "sourceId": "ecb-news",
       "sourceName": "欧洲央行 · 新闻与讲话",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -5888,7 +5940,7 @@
       "sourceId": "sec-news",
       "sourceName": "美国SEC · 监管新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -5929,7 +5981,7 @@
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -6006,7 +6058,7 @@
       "sourceId": "ecb-news",
       "sourceName": "欧洲央行 · 新闻与讲话",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -6027,7 +6079,7 @@
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -6045,7 +6097,7 @@
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -6100,7 +6152,7 @@
       "sourceId": "huggingface",
       "sourceName": "Hugging Face",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -6138,7 +6190,7 @@
       "sourceId": "fed-news",
       "sourceName": "美联储 · 新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -6157,7 +6209,7 @@
       "sourceId": "huggingface",
       "sourceName": "Hugging Face",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -6174,7 +6226,7 @@
       "sourceId": "yt-deepmind",
       "sourceName": "Google DeepMind · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "写作与研究"
@@ -6191,7 +6243,7 @@
       "sourceId": "huggingface",
       "sourceName": "Hugging Face",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -6208,7 +6260,7 @@
       "sourceId": "yt-anthropic",
       "sourceName": "Anthropic · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -6224,7 +6276,7 @@
       "sourceId": "yt-anthropic",
       "sourceName": "Anthropic · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -6244,7 +6296,7 @@
       "sourceId": "google-ai",
       "sourceName": "Google AI",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -6263,7 +6315,7 @@
       "sourceId": "google-ai",
       "sourceName": "Google AI",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -6282,7 +6334,7 @@
       "sourceId": "hkma-circulars",
       "sourceName": "香港金管局 · 监管通告",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -6304,7 +6356,7 @@
       "sourceId": "fed-news",
       "sourceName": "美联储 · 新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -6325,7 +6377,7 @@
       "sourceId": "fed-news",
       "sourceName": "美联储 · 新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -6344,7 +6396,7 @@
       "sourceId": "macau-culture",
       "sourceName": "澳门文化局 · 新闻",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "tags": [],
       "kind": "collected",
       "dateLabel": "原文",
@@ -6362,7 +6414,7 @@
       "sourceId": "macau-culture",
       "sourceName": "澳门文化局 · 新闻",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "tags": [],
       "kind": "collected",
       "dateLabel": "原文",
@@ -6380,7 +6432,7 @@
       "sourceId": "macau-culture",
       "sourceName": "澳门文化局 · 新闻",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "tags": [],
       "kind": "collected",
       "dateLabel": "原文",
@@ -6398,7 +6450,7 @@
       "sourceId": "macau-culture",
       "sourceName": "澳门文化局 · 新闻",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "tags": [],
       "kind": "collected",
       "dateLabel": "原文",
@@ -6416,7 +6468,7 @@
       "sourceId": "macau-culture",
       "sourceName": "澳门文化局 · 新闻",
       "category": "本地新闻",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "tags": [],
       "kind": "collected",
       "dateLabel": "原文",
@@ -6497,7 +6549,7 @@
       "sourceId": "ecb-news",
       "sourceName": "欧洲央行 · 新闻与讲话",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -6521,7 +6573,7 @@
       "sourceId": "google-ai",
       "sourceName": "Google AI",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -6540,7 +6592,7 @@
       "sourceId": "ableton-link",
       "sourceName": "Ableton Link · 正式发行",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "实时交互",
@@ -6558,7 +6610,7 @@
       "sourceId": "ecb-news",
       "sourceName": "欧洲央行 · 新闻与讲话",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -6599,7 +6651,7 @@
       "sourceId": "yt-deepmind",
       "sourceName": "Google DeepMind · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "写作与研究"
@@ -6619,7 +6671,7 @@
       "sourceId": "uk-dsit",
       "sourceName": "英国DSIT · 科技与AI政策",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [],
       "jurisdiction": "英国"
@@ -6657,7 +6709,7 @@
       "sourceId": "uk-dsit",
       "sourceName": "英国DSIT · 科技与AI政策",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "写作与研究"
@@ -6736,7 +6788,7 @@
       "sourceId": "huggingface",
       "sourceName": "Hugging Face",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -6752,7 +6804,7 @@
       "sourceId": "huggingface",
       "sourceName": "Hugging Face",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -6769,7 +6821,7 @@
       "sourceId": "yt-deepmind",
       "sourceName": "Google DeepMind · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "写作与研究"
@@ -6782,14 +6834,14 @@
       "publishedAt": "2026-12-16T16:34:18.000Z",
       "dateLabel": "仓库更新",
       "tags": [],
-      "stars": 438,
+      "stars": 439,
       "license": "未声明或未识别，请核对仓库许可",
       "id": "6f0bf63289023b2f6286",
       "platform": "GitHub",
       "sourceId": "github-audio-ai",
       "sourceName": "IRCAM ACIDS · 音频研究开源",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "AI 音乐",
@@ -6809,14 +6861,14 @@
         "generative-model",
         "neural-network"
       ],
-      "stars": 1849,
+      "stars": 1851,
       "license": "未声明或未识别，请核对仓库许可",
       "id": "d9ae209ac0fc9babd194",
       "platform": "GitHub",
       "sourceId": "github-audio-ai",
       "sourceName": "IRCAM ACIDS · 音频研究开源",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "AI 音乐",
@@ -6837,7 +6889,7 @@
       "sourceId": "google-ai",
       "sourceName": "Google AI",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -6926,7 +6978,7 @@
       "sourceId": "yt-anthropic",
       "sourceName": "Anthropic · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -6941,7 +6993,7 @@
       "sourceId": "sec-news",
       "sourceName": "美国SEC · 监管新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -6961,7 +7013,7 @@
       "sourceId": "huggingface",
       "sourceName": "Hugging Face",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -6978,7 +7030,7 @@
       "sourceId": "yt-deepmind",
       "sourceName": "Google DeepMind · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "写作与研究"
@@ -6997,7 +7049,7 @@
       "sourceId": "steinberg-updates",
       "sourceName": "Steinberg · 官方公告",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -7016,30 +7068,9 @@
       "sourceId": "yt-deepmind",
       "sourceName": "Google DeepMind · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
-    },
-    {
-      "title": "Notice: Patent Journal special notices: 7178",
-      "url": "https://www.gov.uk/government/publications/patent-journal-special-notices-7178",
-      "summary": "Publication date 16 December 2026.",
-      "publishedAt": "2026-12-16T04:30:03.000Z",
-      "dateLabel": "更新",
-      "tags": [
-        "Notice"
-      ],
-      "id": "c6b3b642e525187f7ad1",
-      "platform": "官方资讯",
-      "sourceId": "uk-ipo",
-      "sourceName": "英国知识产权局 · 动态",
-      "category": "法律政策",
-      "collectedAt": "2026-12-21T05:50:05.787Z",
-      "kind": "collected",
-      "topics": [
-        "法律与版权"
-      ],
-      "jurisdiction": "英国"
     },
     {
       "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
@@ -7052,7 +7083,7 @@
       "sourceId": "huggingface",
       "sourceName": "Hugging Face",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -7084,7 +7115,7 @@
       "sourceId": "sec-news",
       "sourceName": "美国SEC · 监管新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -7108,7 +7139,7 @@
       "sourceId": "google-ai",
       "sourceName": "Google AI",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -7125,7 +7156,7 @@
       "sourceId": "yt-deepmind",
       "sourceName": "Google DeepMind · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "写作与研究"
@@ -7146,7 +7177,7 @@
       "sourceId": "google-ai",
       "sourceName": "Google AI",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -7202,7 +7233,7 @@
       "sourceId": "huggingface",
       "sourceName": "Hugging Face",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -7218,7 +7249,7 @@
       "sourceId": "huggingface",
       "sourceName": "Hugging Face",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": []
@@ -7239,7 +7270,7 @@
       "sourceId": "google-ai",
       "sourceName": "Google AI",
       "category": "AI 动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -7259,7 +7290,7 @@
       "sourceId": "steinberg-updates",
       "sourceName": "Steinberg · 官方公告",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -7300,7 +7331,7 @@
       "sourceId": "steinberg-updates",
       "sourceName": "Steinberg · 官方公告",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -7320,7 +7351,7 @@
       "sourceId": "steinberg-updates",
       "sourceName": "Steinberg · 官方公告",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -7340,7 +7371,7 @@
       "sourceId": "steinberg-updates",
       "sourceName": "Steinberg · 官方公告",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -7359,7 +7390,7 @@
       "sourceId": "yt-deepmind",
       "sourceName": "Google DeepMind · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -7374,7 +7405,7 @@
       "sourceId": "sec-news",
       "sourceName": "美国SEC · 监管新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -7413,7 +7444,7 @@
       "sourceId": "hkma-scam-alert",
       "sourceName": "香港金管局 · 防骗提醒",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -7480,7 +7511,7 @@
       "sourceId": "sec-news",
       "sourceName": "美国SEC · 监管新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -7500,7 +7531,7 @@
       "sourceId": "sec-news",
       "sourceName": "美国SEC · 监管新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -7542,7 +7573,7 @@
       "sourceId": "fed-news",
       "sourceName": "美联储 · 新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -7582,7 +7613,7 @@
       "sourceId": "yt-anthropic",
       "sourceName": "Anthropic · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -7598,7 +7629,7 @@
       "sourceId": "yt-anthropic",
       "sourceName": "Anthropic · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -7614,7 +7645,7 @@
       "sourceId": "yt-anthropic",
       "sourceName": "Anthropic · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -7632,7 +7663,7 @@
       "sourceId": "ableton-blog",
       "sourceName": "Ableton · 创作与技术",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -7651,7 +7682,7 @@
       "sourceId": "yt-deepmind",
       "sourceName": "Google DeepMind · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -7771,7 +7802,7 @@
       "sourceId": "fed-news",
       "sourceName": "美联储 · 新闻",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -7807,7 +7838,7 @@
       "sourceId": "hkma-scam-alert",
       "sourceName": "香港金管局 · 防骗提醒",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -7826,7 +7857,7 @@
       "sourceId": "hkma-scam-alert",
       "sourceName": "香港金管局 · 防骗提醒",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -8067,7 +8098,7 @@
       "sourceId": "steinberg-updates",
       "sourceName": "Steinberg · 官方公告",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -8086,7 +8117,7 @@
       "sourceId": "yt-deepmind",
       "sourceName": "Google DeepMind · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -8199,7 +8230,7 @@
       "sourceId": "hkma-circulars",
       "sourceName": "香港金管局 · 监管通告",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -8257,7 +8288,7 @@
       "sourceId": "hkma-circulars",
       "sourceName": "香港金管局 · 监管通告",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -8299,7 +8330,7 @@
       "sourceId": "yt-deepmind",
       "sourceName": "Google DeepMind · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -8354,7 +8385,7 @@
       "sourceId": "steinberg-updates",
       "sourceName": "Steinberg · 官方公告",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -8388,7 +8419,7 @@
       "sourceId": "hkma-circulars",
       "sourceName": "香港金管局 · 监管通告",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -8408,7 +8439,7 @@
       "sourceId": "hkma-circulars",
       "sourceName": "香港金管局 · 监管通告",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -8431,7 +8462,7 @@
       "sourceId": "ableton-blog",
       "sourceName": "Ableton · 创作与技术",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -8458,34 +8489,6 @@
         "金融观察"
       ],
       "jurisdiction": "美国"
-    },
-    {
-      "title": "ryurikoneko/DAWLoop",
-      "summary": "AI-assisted music creation and verifiable DAW automation: open-source Desktop and Runtime, plus the proprietary DAWLoop Composer VST3 plugin.",
-      "url": "https://github.com/ryurikoneko/DAWLoop",
-      "publishedAt": "2026-12-01T18:21:29.000Z",
-      "dateLabel": "仓库更新",
-      "tags": [
-        "ableton-live",
-        "ai-agents",
-        "ai-music",
-        "audio-to-midi",
-        "automation",
-        "bitwig-studio"
-      ],
-      "stars": 24,
-      "license": "MIT",
-      "id": "2812c427d2ebca20a6c8",
-      "platform": "GitHub",
-      "sourceId": "github-audio-midi",
-      "sourceName": "GitHub · 音频转 MIDI",
-      "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
-      "kind": "collected",
-      "topics": [
-        "AI 音乐",
-        "音乐制作"
-      ]
     },
     {
       "title": "CellGemma: Simulating how cells respond to drugs",
@@ -8536,7 +8539,7 @@
       "sourceId": "miniflux-releases",
       "sourceName": "Miniflux · 正式发行",
       "category": "工作流",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -8554,14 +8557,14 @@
         "midi",
         "music-information-retrieval"
       ],
-      "stars": 636,
+      "stars": 640,
       "license": "Apache-2.0",
       "id": "420efbdd5c5c35b3c0d4",
       "platform": "GitHub",
       "sourceId": "github-audio-midi",
       "sourceName": "GitHub · 音频转 MIDI",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "AI 音乐",
@@ -8579,7 +8582,7 @@
       "sourceId": "hkma-circulars",
       "sourceName": "香港金管局 · 监管通告",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -8602,7 +8605,7 @@
       "sourceId": "ableton-link",
       "sourceName": "Ableton Link · 正式发行",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "实时交互",
@@ -8623,7 +8626,7 @@
       "sourceId": "github-audio-ai",
       "sourceName": "IRCAM ACIDS · 音频研究开源",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "AI 音乐",
@@ -8644,7 +8647,7 @@
       "sourceId": "ableton-blog",
       "sourceName": "Ableton · 创作与技术",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -8742,7 +8745,7 @@
       "sourceId": "ableton-link",
       "sourceName": "Ableton Link · 正式发行",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "实时交互",
@@ -8763,7 +8766,7 @@
       "sourceId": "ableton-blog",
       "sourceName": "Ableton · 创作与技术",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -8784,7 +8787,7 @@
       "sourceId": "crawl4ai-releases",
       "sourceName": "Crawl4AI · 正式发行",
       "category": "工作流",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -8800,7 +8803,7 @@
       "sourceId": "yt-anthropic",
       "sourceName": "Anthropic · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -8853,7 +8856,7 @@
       "sourceId": "yt-anthropic",
       "sourceName": "Anthropic · YouTube",
       "category": "视频分享",
-      "collectedAt": "2026-12-31T19:56:37.454Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -8870,7 +8873,7 @@
       "sourceId": "steinberg-updates",
       "sourceName": "Steinberg · 官方公告",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -8888,7 +8891,7 @@
       "sourceId": "hkma-circulars",
       "sourceName": "香港金管局 · 监管通告",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -8908,7 +8911,7 @@
       "sourceId": "wipo-news",
       "sourceName": "WIPO · 知识产权新闻",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -8930,7 +8933,7 @@
       "sourceId": "ableton-blog",
       "sourceName": "Ableton · 创作与技术",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -8951,7 +8954,7 @@
       "sourceId": "ableton-blog",
       "sourceName": "Ableton · 创作与技术",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -8972,7 +8975,7 @@
       "sourceId": "github-audio-ai",
       "sourceName": "IRCAM ACIDS · 音频研究开源",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "AI 音乐",
@@ -8993,7 +8996,7 @@
       "sourceId": "github-audio-ai",
       "sourceName": "IRCAM ACIDS · 音频研究开源",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "AI 音乐",
@@ -9058,7 +9061,7 @@
       "sourceId": "steinberg-updates",
       "sourceName": "Steinberg · 官方公告",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -9079,7 +9082,7 @@
       "sourceId": "ableton-link",
       "sourceName": "Ableton Link · 正式发行",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "实时交互",
@@ -9100,7 +9103,7 @@
       "sourceId": "ableton-blog",
       "sourceName": "Ableton · 创作与技术",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -9121,7 +9124,7 @@
       "sourceId": "ableton-blog",
       "sourceName": "Ableton · 创作与技术",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -9161,7 +9164,7 @@
       "sourceId": "ableton-blog",
       "sourceName": "Ableton · 创作与技术",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -9181,7 +9184,7 @@
       "sourceId": "steinberg-updates",
       "sourceName": "Steinberg · 官方公告",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -9203,7 +9206,7 @@
       "sourceId": "github-audio-ai",
       "sourceName": "IRCAM ACIDS · 音频研究开源",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "AI 音乐",
@@ -9223,7 +9226,7 @@
       "sourceId": "steinberg-updates",
       "sourceName": "Steinberg · 官方公告",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -9244,7 +9247,7 @@
       "sourceId": "ableton-blog",
       "sourceName": "Ableton · 创作与技术",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -9265,7 +9268,7 @@
       "sourceId": "miniflux-releases",
       "sourceName": "Miniflux · 正式发行",
       "category": "工作流",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -9308,7 +9311,7 @@
       "dateLabel": "原帖",
       "cautions": "已读取公开原帖；收录不代表已完成其中各项安装与兼容性测试。",
       "browserReadOn": "2026-11-01",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "topics": []
     },
     {
@@ -9329,7 +9332,7 @@
       "dateLabel": "原帖",
       "cautions": "社区作者的项目介绍；原帖中的版本、数量和效果宣称未作为本索引的已验证结论。",
       "browserReadOn": "2026-11-01",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "topics": []
     },
     {
@@ -9351,7 +9354,7 @@
       "dateLabel": "原帖",
       "cautions": "已读取公开分享，尚未在本项目安装运行该工具。",
       "browserReadOn": "2026-11-01",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "topics": []
     },
     {
@@ -9373,7 +9376,7 @@
       "dateLabel": "原帖",
       "cautions": "社区索引不构成安装推荐；本次未逐一运行索引中的第三方 Skills。",
       "browserReadOn": "2026-11-01",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "topics": []
     },
     {
@@ -9390,7 +9393,7 @@
       "sourceId": "ableton-blog",
       "sourceName": "Ableton · 创作与技术",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -9431,7 +9434,7 @@
       "sourceId": "steinberg-updates",
       "sourceName": "Steinberg · 官方公告",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -9469,7 +9472,7 @@
       "sourceId": "hkma-insight",
       "sourceName": "香港金管局 · 汇思",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -9563,7 +9566,7 @@
         "编辑方法",
         "事实核验"
       ],
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "sourceId": "editorial-writing",
       "sourceName": "写作资料 · 原文精读",
       "topics": [
@@ -9584,7 +9587,7 @@
       "sourceId": "miniflux-releases",
       "sourceName": "Miniflux · 正式发行",
       "category": "工作流",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -9602,7 +9605,7 @@
       "sourceId": "ableton-link",
       "sourceName": "Ableton Link · 正式发行",
       "category": "音乐科技",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": [
         "实时交互",
@@ -9664,7 +9667,7 @@
       "sourceId": "crawl4ai-releases",
       "sourceName": "Crawl4AI · 正式发行",
       "category": "工作流",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "topics": []
     },
@@ -9679,7 +9682,7 @@
       "sourceId": "wipo-news",
       "sourceName": "WIPO · 知识产权新闻",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -9698,7 +9701,7 @@
       "sourceId": "wipo-news",
       "sourceName": "WIPO · 知识产权新闻",
       "category": "法律政策",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -9757,7 +9760,7 @@
       "sourceId": "hkma-insight",
       "sourceName": "香港金管局 · 汇思",
       "category": "财经动态",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "kind": "collected",
       "dateLabel": "原文",
       "topics": [
@@ -9788,7 +9791,7 @@
         "编辑方法",
         "事实核验"
       ],
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "sourceId": "editorial-writing",
       "sourceName": "写作资料 · 原文精读",
       "topics": [
@@ -9818,7 +9821,7 @@
         "编辑方法",
         "事实核验"
       ],
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "sourceId": "editorial-writing",
       "sourceName": "写作资料 · 原文精读",
       "topics": [
@@ -9848,7 +9851,7 @@
         "编辑方法",
         "事实核验"
       ],
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "sourceId": "editorial-writing",
       "sourceName": "写作资料 · 原文精读",
       "topics": [
@@ -9878,7 +9881,7 @@
         "编辑方法",
         "事实核验"
       ],
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "sourceId": "editorial-writing",
       "sourceName": "写作资料 · 原文精读",
       "topics": [
@@ -9909,7 +9912,7 @@
         "编辑方法",
         "事实核验"
       ],
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "sourceId": "editorial-writing",
       "sourceName": "写作资料 · 原文精读",
       "topics": [
@@ -9930,7 +9933,7 @@
       "summary": "[2026年10月20日至2027年12月31日 ]",
       "publishedAt": "2026-10-23T07:39:43.000Z",
       "dateLabel": "来源更新",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "sourceId": "macau-events",
       "sourceName": "澳门文化局 · 活动日历",
       "region": "macau",
@@ -9949,7 +9952,7 @@
       "summary": "[2026年11月3日至2028年7月30日 ]",
       "publishedAt": "2026-11-03T08:36:29.000Z",
       "dateLabel": "来源更新",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "sourceId": "macau-events",
       "sourceName": "澳门文化局 · 活动日历",
       "region": "macau",
@@ -9968,7 +9971,7 @@
       "summary": "[2026年11月3日至2027年3月28日 ]",
       "publishedAt": "2026-11-03T08:39:51.000Z",
       "dateLabel": "来源更新",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "sourceId": "macau-events",
       "sourceName": "澳门文化局 · 活动日历",
       "region": "macau",
@@ -9987,7 +9990,7 @@
       "summary": "[2026年11月27日至2027年2月28日 ]",
       "publishedAt": "2026-11-24T03:09:48.000Z",
       "dateLabel": "来源更新",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "sourceId": "macau-events",
       "sourceName": "澳门文化局 · 活动日历",
       "region": "macau",
@@ -10006,7 +10009,7 @@
       "summary": "[2026年12月3日至2027年1月30日 ]",
       "publishedAt": "2026-12-03T00:54:36.000Z",
       "dateLabel": "来源更新",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "sourceId": "macau-events",
       "sourceName": "澳门文化局 · 活动日历",
       "region": "macau",
@@ -10025,7 +10028,7 @@
       "summary": "[2026年12月12日至2027年3月7日 ]",
       "publishedAt": "2026-12-14T07:24:41.000Z",
       "dateLabel": "来源更新",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "sourceId": "macau-events",
       "sourceName": "澳门文化局 · 活动日历",
       "region": "macau",
@@ -10044,7 +10047,7 @@
       "summary": "[2026年12月30日至2027年5月2日 ]",
       "publishedAt": "2026-12-29T09:48:40.000Z",
       "dateLabel": "来源更新",
-      "collectedAt": "2027-01-01T07:07:41.712Z",
+      "collectedAt": "2027-01-01T19:57:31.575Z",
       "sourceId": "macau-events",
       "sourceName": "澳门文化局 · 活动日历",
       "region": "macau",
